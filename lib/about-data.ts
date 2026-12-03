@@ -693,7 +693,7 @@ export const ourTeam: TeamMember[] = [
   {
     name: "Pranay Mishra",
     role: "Director of Technology",
-    imagePath: "/images/team/pranay-mishra.jpeg",
+    imagePath: "/images/team/pranay_latest.jpeg",
     description: "Pranay Mishra leads website development at TRIIBE, managing its production website and infrastructure for nonprofit founders. A Mechanical Engineering undergraduate at BIT Mesra, he works across the full stack to keep applications fast, reliable, and maintainable. Since joining in February 2026, he has built and shipped features for the Fellowship, Grants, event ticketing, and the TRIIBE Index. Most recently, he launched the Summit 2027 page and built the blog page that houses The TRIIBUNE, TRIIBE's official newsletter.",
     linkedIn: "https://www.linkedin.com/in/pranay--mishra/",
   },
