@@ -303,7 +303,7 @@ export default function AboutPage() {
                     transition: "opacity 0.3s ease",
                   }}
                 >
-                  +
+                  
                 </span>
               </p>
               <p style={{ fontSize: 11, color: "#002c19cc" }}>
