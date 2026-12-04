@@ -1,6 +1,16 @@
 import React from "react";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Header from "@/components/header";
+
+export const metadata: Metadata = {
+  title: "Pre-seed venture fund | TRIIBE",
+  description:
+    "Philanthropy is the most overlooked network for venture. Half our carry backs nonprofit founders under 30.",
+  alternates: {
+    canonical: "https://www.triibe.org/ventures",
+  },
+};
 
 const page = () => {
   return (
