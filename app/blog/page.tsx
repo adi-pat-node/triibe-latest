@@ -20,7 +20,7 @@ export default async function BlogIndexPage() {
           The TRIIBUNE
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
-          Monthly newsletter and updates on our mission to help next-gen nonprofit founders scale their impact.
+          Monthly newsletters and updates on our mission to help next-gen nonprofit founders scale their impact.
         </p>
       </header>
 
