@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Header from "@/components/header";
+import SimplifiedFooter from "@/components/simplified-footer";
 
 export const metadata: Metadata = {
   title: "Pre-seed venture fund | TRIIBE",
@@ -62,6 +63,7 @@ const page = () => {
           </div>
         </div>
       </section>
+      <SimplifiedFooter />
     </main>
   );
 };
