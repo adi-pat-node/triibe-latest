@@ -379,7 +379,7 @@ export default function AboutPage() {
           <FadeUp delay={0}>
             <SectionHeader
               title="Associate Board"
-              description="Associate Board Members serve as a pipeline to the Board of Directors, contribute to the Corporation's standing committees, and provide perspective and recommendations on the direction of the Corporation."
+              description="Associate Board members serve as a pipeline to the Board of Directors, contribute to the Corporation's standing committees, and provide perspective and recommendations on the direction of the Corporation."
             />
           </FadeUp>
 
