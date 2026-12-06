@@ -419,7 +419,7 @@ export default function TheMissingLayerPage() {
                 foundation in 1867,<Cite>23</Cite> the U.S. charitable deduction
                 in 1917,<Cite>24</Cite> the first donor-advised fund in 1931,
                 <Cite>25</Cite> impact investing in 1969,<Cite>26</Cite> and
-                crowdfunding in 2010.<Cite>27</Cite> Every one of them made it
+                crowdfunding in 2010. Every one of them made it
                 easier to give. None of them rewarded anyone for looking.
               </p>
               <p className="mt-4">
