@@ -1,14 +1,14 @@
-"use client";
-
-import { usePathname } from "next/navigation";
-
 const footerColumns = [
   {
     title: "About",
     links: [
       { label: "Team", href: "/about" },
       { label: "Fellows", href: "/100" },
-      { label: "Ventures", href: "/ventures" },
+      {
+        label: "Ventures",
+        href: "https://www.triibeventures.com",
+        target: "_blank",
+      },
     ],
   },
   {
@@ -25,9 +25,6 @@ const footerColumns = [
 ];
 
 export default function SimplifiedFooter() {
-  const pathname = usePathname();
-  const isVenturesPage = pathname?.replace(/\/$/, "") === "/ventures";
-
   return (
     <footer className="flex flex-col items-start pt-16 pb-0 px-4 md:px-25 lg:px-[200px] relative w-full bg-white border-t border-gray-200">
       <div className="flex flex-col items-start gap-12 relative w-full max-w-[1200px] mx-auto">
@@ -47,23 +44,19 @@ export default function SimplifiedFooter() {
                 {column.title}
               </h3>
               <nav className="flex flex-col items-start gap-2">
-                {column.links
-                  .filter(
-                    (link) => !(isVenturesPage && link.href === "/ventures")
-                  )
-                  .map((link, linkIndex) => (
-                    <a
-                      key={linkIndex}
-                      href={link.href}
-                      {...(link.target && {
-                        target: link.target,
-                        rel: "noopener noreferrer",
-                      })}
-                      className="font-normal text-[#002c19]/80 text-sm tracking-[0] leading-5 hover:text-black transition-colors"
-                    >
-                      {link.label}
-                    </a>
-                  ))}
+                {column.links.map((link, linkIndex) => (
+                  <a
+                    key={linkIndex}
+                    href={link.href}
+                    {...(link.target && {
+                      target: link.target,
+                      rel: "noopener noreferrer",
+                    })}
+                    className="font-normal text-[#002c19]/80 text-sm tracking-[0] leading-5 hover:text-black transition-colors"
+                  >
+                    {link.label}
+                  </a>
+                ))}
               </nav>
             </div>
           ))}

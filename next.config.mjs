@@ -83,6 +83,16 @@ const nextConfig = {
         destination: "/100",
         permanent: true,
       },
+      {
+        source: "/ventures",
+        destination: "https://www.triibeventures.com",
+        permanent: true,
+      },
+      {
+        source: "/ventures/:path*",
+        destination: "https://www.triibeventures.com/:path*",
+        permanent: true,
+      },
     ];
   },
   async rewrites() {
