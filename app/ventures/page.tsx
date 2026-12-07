@@ -20,18 +20,15 @@ const page = () => {
 
       <section className="flex-1 pt-28 md:pt-36 pb-20 md:pb-28 px-4 sm:px-6 bg-white flex items-center">
         <div className="w-full max-w-[780px] mx-auto text-[#002c19]">
-          <h1 className="flex flex-wrap items-center gap-3 sm:gap-4 mb-10 md:mb-12">
+          <h1 className="mb-10 md:mb-12">
             <Image
-              src="/images/TRIIBELOGOS/TRIIBE NAME.png"
-              alt="TRIIBE"
-              width={220}
-              height={64}
+              src="/images/TRIIBELOGOS/TRIIBE VENTURES.jpeg"
+              alt="TRIIBE Ventures"
+              width={390}
+              height={48}
               priority
-              className="h-9 sm:h-11 md:h-12 w-auto object-contain"
+              className="h-auto w-full max-w-[290px] sm:max-w-[340px] md:max-w-[380px] object-contain"
             />
-            <span className="text-[48px] sm:text-[60px] md:text-[66px] font-bold tracking-tight text-[#002c19] leading-none">
-              Ventures
-            </span>
           </h1>
 
           <div className="space-y-6 text-lg sm:text-xl leading-relaxed text-[#002c19]/90 font-normal">
