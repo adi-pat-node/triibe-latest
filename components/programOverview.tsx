@@ -12,20 +12,18 @@ export default function ProgramOverviewTest() {
       <main className="w-full flex flex-col">
         <section className="pt-16 md:pt-20 pb-8 md:pb-10 px-4 sm:px-6 md:px-12 bg-white">
           <div className="max-w-[1040px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-10">
-            
             <div className="text-center lg:text-left text-[#002c19]">
-              <h2 className="text-xl sm:text-2xl lg:text-[23px] xl:text-[25px] font-bold tracking-tight mb-4 leading-[1.4]">
-                Our mission is to embed philanthropic <br/> values in future
-                generations
+              <h2 className="text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] font-bold tracking-tight mb-4 leading-[1.4]">
+                Our mission is to embed philanthropic <br /> values in future
+                generations.
               </h2>
-              <h2 className="text-xl sm:text-2xl lg:text-[23px] xl:text-[25px] font-bold tracking-tight leading-[1.45]">
-                To do so, we back 100 young philentrepreneurs.
-                
+              <h2 className="text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] font-bold tracking-tight leading-[1.45]">
+                To do so, each year we curate an index of 100 leading <br />{" "}
+                nonprofit founders under 30, called the TRIIBE I00.
               </h2>
             </div>
 
-            
-            <div className="w-full max-w-[260px] shrink-0 flex flex-col gap-5 lg:gap-6">
+            <div className="w-full max-w-[260px] shrink-0 flex flex-col gap-3 lg:gap-3.5">
               <div className="border border-[#002c19] px-6 py-5 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
                 <h4 className="text-lg font-bold text-center text-white whitespace-nowrap">
                   Direct funding
@@ -68,21 +66,17 @@ export default function ProgramOverviewTest() {
               </div>
 
               <div className="flex-1 text-center md:text-left flex flex-col justify-center w-full px-4 sm:px-0">
-                <h3 className="text-sm sm:text-[17px] md:text-lg font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-relaxed tracking-[0.01em]">
-                  Each year, we curate an index of 100 leading nonprofit founders under 30
-                  called the TRIIBE I00.
-                </h3>
-
-                <h3 className="text-sm sm:text-[17px] md:text-lg font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-relaxed tracking-[0.01em]">
-                  <p>
-                    In 2025, these founders spanned 23 countries, represented 653 years of nonprofit leadership,
-                  </p>{" "}
+                <h3 className="text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-[1.4] tracking-tight">
+                  <span className="block">
+                    In 2025, these founders spanned 23 countries, represented
+                    653 years of nonprofit leadership,
+                  </span>{" "}
                   and collectively raised $15.5M.
                 </h3>
 
-                <div className="text-sm sm:text-[17px] md:text-lg font-medium flex flex-col gap-1 tracking-[0.01em] max-w-xl mx-auto md:mx-0">
-                  Measured by Purposefy, every dollar donated yields $3.60 in
-                  social return.
+                <div className="text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] font-medium flex flex-col gap-1 leading-[1.45] tracking-tight max-w-xl mx-auto md:mx-0">
+                  Purposefy, a company that measures social impact, <br /> found
+                  every dollar donated yields $3.60 in social return.
                 </div>
               </div>
             </div>
@@ -127,7 +121,24 @@ export default function ProgramOverviewTest() {
           </div>
         </section>
 
-        <section className="pt-0 md:pt-0 pb-16 px-4 md:px-25 lg:px-[200px] bg-white w-full">
+        <section className="py-12 w-full px-4 md:px-25 lg:px-50">
+          <div className="w-full max-w-[1200px] mx-auto transition-all duration-300 hover:scale-[1.02]">
+            <div className="bg-white border border-gray-200 rounded-3xl px-8 md:px-12 py-8 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+              <p className="text-2xl md:text-3xl font-medium text-[#002c19]">
+                Hear from our philentrepreneurs
+              </p>
+
+              <Link
+                href="/talk"
+                className="inline-flex items-center justify-center h-[44px] px-10 rounded-sm font-semibold text-base bg-[#002c19] text-white hover:bg-[#1C5945] whitespace-nowrap transition-all duration-300   hover:text-white hover:scale-105"
+              >
+                TRIIBE Talk
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* <section className="pt-0 md:pt-0 pb-16 px-4 md:px-25 lg:px-[200px] bg-white w-full">
           <div className="max-w-[1200px] mx-auto text-center text-[#002c19]">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
               <div className="border border-[#002c19] rounded-2xl p-8 md:p-10 flex flex-col justify-between items-center h-full">
@@ -187,7 +198,7 @@ export default function ProgramOverviewTest() {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
       </main>
     </>
   );

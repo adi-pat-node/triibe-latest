@@ -93,9 +93,9 @@ export default function SpeakerBriefClient({
               The goal of a TRIIBE Talk
             </h2>
             <p className="text-lg leading-relaxed opacity-90">
-              A TRIIBE Talk is a moderated, intergenerational conversation
-              featuring next-gen voices. Our goal is to create practical,
-              inspiring, and solutions-oriented discussions.
+              A TRIIBE Talk is a moderated, intergenerational fireside chat with
+              two guests. Our goal is to create practical, inspiring, and
+              solutions-oriented discussions.
             </p>
             {/* <p className="text-lg leading-relaxed opacity-90">
               We want to hear about real experiences, hard-learned lessons, and
@@ -112,7 +112,7 @@ export default function SpeakerBriefClient({
                 <h3 className="font-bold text-xl mb-3">Be concise & dynamic</h3>
                 <p className="opacity-90 leading-relaxed">
                   Responses should ideally be kept to about three minutes per
-                  question. Build on your fellow panelists' comments rather than
+                  question. Build on your fellow speaker's comments rather than
                   starting from scratch every time.
                 </p>
               </div>
@@ -126,9 +126,9 @@ export default function SpeakerBriefClient({
               <div className="bg-[#002c19]/5 p-8 rounded-2xl border border-[#002c19]/10">
                 <h3 className="font-bold text-xl mb-3">Keep it apolitical</h3>
                 <p className="opacity-90 leading-relaxed">
-                  TRIIBE Talks are designed to unite innovators and investors
-                  around shared solutions. Discussions must remain apolitical to
-                  maintain consistency and community integrity.
+                  TRIIBE Talks are designed to unite generations around shared
+                  solutions. Discussions must remain apolitical to maintain
+                  consistency and community integrity.
                 </p>
               </div>
               <div className="bg-[#002c19]/5 p-8 rounded-2xl border border-[#002c19]/10">
@@ -151,14 +151,16 @@ export default function SpeakerBriefClient({
                 <span className="font-bold min-w-[120px]">30 mins prior:</span>
                 <span>
                   Arrive at the venue, meet the host, get mic'd up, and connect
-                  with your fellow speakers.
+                  with your fellow speaker.
                 </span>
               </li>
               <li className="flex gap-4">
-                <span className="font-bold min-w-[120px]">The panel:</span>
+                <span className="font-bold min-w-[120px]">
+                  The fireside chat:
+                </span>
                 <span>
-                  Expect a 30-minute moderated discussion covering 2 core
-                  questions.
+                  Expect a 30-minute moderated conversation, with about three
+                  minutes per response.
                 </span>
               </li>
               <li className="flex gap-4">

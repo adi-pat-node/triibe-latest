@@ -182,8 +182,9 @@ const EventsPage = () => {
               />
 
               <div className="text-[#002c19]/80 text-lg mb-8 leading-relaxed mt-4 font-normal flex flex-col gap-1">
-                <p>Intergenerational fireside chats,</p>
-                <p>featuring next-gen voices</p>
+                <p>
+                  Intergenerational fireside chats, featuring next-gen voices
+                </p>
               </div>
 
               <div className="flex w-full items-center justify-start gap-4">

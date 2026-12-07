@@ -44,7 +44,7 @@ export default function Header() {
 
               { name: "TRIIBE Talk", href: "/talk" },
 
-              { name: "TRIIBE Grants", href: "/grants" },
+              /* { name: "TRIIBE Grants", href: "/grants" }, */
 
               /* { name: "Fellowship", href: "/fellowship" }, */
 
@@ -115,7 +115,7 @@ export default function Header() {
 
             { name: "TRIIBE Talk", href: "/talk" },
 
-            { name: "TRIIBE Grants", href: "/grants" },
+            /* { name: "TRIIBE Grants", href: "/grants" }, */
 
             /* { name: "Fellowship", href: "/fellowship" }, */
 
