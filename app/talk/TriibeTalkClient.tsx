@@ -135,7 +135,7 @@ const mediaCards = [
       },
     ],
   },
-  {
+  /* {
     id: "workshops",
     title: "Latest TRIIBE Talk",
     image: "/images/media/archive/Workshop16.jpg",
@@ -150,7 +150,7 @@ const mediaCards = [
         href: "https://www.youtube.com/watch?v=-TY4Iz5BNxg",
       },
     ],
-  },
+  }, */
 ];
 
 const EventsPage = () => {
@@ -182,7 +182,7 @@ const EventsPage = () => {
               />
 
               <div className="text-[#002c19]/80 text-lg mb-8 leading-relaxed mt-4 font-normal flex flex-col gap-1">
-                <p>Intergenerational conversations,</p>
+                <p>Intergenerational fireside chats,</p>
                 <p>featuring next-gen voices</p>
               </div>
 
@@ -298,7 +298,13 @@ const EventsPage = () => {
       {/* Latest Podcast and Latest TRIIBE Talk Cards */}
       <section className="pt-8 pb-12 px-4 md:px-12 lg:px-50 bg-[#3036411A]">
         <div className="max-w-300 mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div
+            className={
+              mediaCards.length === 1
+                ? "max-w-[680px] mx-auto"
+                : "grid grid-cols-1 md:grid-cols-2 gap-8"
+            }
+          >
             {mediaCards.map((card) => (
               <div
                 key={card.id}

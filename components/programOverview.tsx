@@ -10,66 +10,44 @@ export default function ProgramOverviewTest() {
   return (
     <>
       <main className="w-full flex flex-col">
-        <section className="pt-14 pb-12 px-4 md:px-12 lg:px-24 bg-white">
-          <div className="max-w-[1200px] mx-auto text-center text-[#002c19]">
-            <div className="w-full max-w-[1450px] mx-auto px-4 sm:px-6 flex flex-col items-center text-center">
-              <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[38px] font-bold tracking-tight mb-1 lg:whitespace-nowrap text-center leading-tight">
-                Our mission is to embed philanthropic values in future
+        <section className="pt-16 md:pt-20 pb-8 md:pb-10 px-4 sm:px-6 md:px-12 bg-white">
+          <div className="max-w-[1040px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-10">
+            
+            <div className="text-center lg:text-left text-[#002c19]">
+              <h2 className="text-xl sm:text-2xl lg:text-[23px] xl:text-[25px] font-bold tracking-tight mb-4 leading-[1.4]">
+                Our mission is to embed philanthropic <br/> values in future
                 generations
               </h2>
-              <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[38px] font-bold tracking-tight mb-6 text-center leading-tight">
-                To do so, we back the leading
-                <br />
-                philentrepreneurs of each generation
+              <h2 className="text-xl sm:text-2xl lg:text-[23px] xl:text-[25px] font-bold tracking-tight leading-[1.45]">
+                To do so, we back 100 young philentrepreneurs.
+                
               </h2>
             </div>
 
-            {/* <div className="flex flex-col gap-3 max-w-4xl mx-auto"> */}
-            {/* <h3 className="text-base sm:text-lg md:text-xl font-medium leading-relaxed tracking-[0.01em]">
-                TRIIBE is the pipeline philanthropy has been missing.
-              </h3> */}
-            {/* </div> */}
-          </div>
-        </section>
+            
+            <div className="w-full max-w-[260px] shrink-0 flex flex-col gap-5 lg:gap-6">
+              <div className="border border-[#002c19] px-6 py-5 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
+                <h4 className="text-lg font-bold text-center text-white whitespace-nowrap">
+                  Direct funding
+                </h4>
+              </div>
 
-        <section className="flex flex-col items-center px-4 sm:px-6 md:px-12 lg:px-20 pt-10 pb-20 w-full max-w-[1000px] mx-auto bg-white">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-10 w-full items-stretch">
-            <div className="border border-[#002c19] px-6 py-7 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-              <h4 className="text-xl font-bold text-center text-white whitespace-nowrap">
-                Direct funding
-              </h4>
-            </div>
+              <div className="border border-[#002c19] px-6 py-5 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
+                <h4 className="text-lg font-bold text-center text-white whitespace-nowrap">
+                  Operational support
+                </h4>
+              </div>
 
-            <div className="border border-[#002c19] px-6 py-7 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-              <h4 className="text-xl font-bold text-center text-white whitespace-nowrap">
-                Operational support
-              </h4>
-            </div>
-
-            <div className="border border-[#002c19] px-6 py-7 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-              <h4 className="text-xl font-bold text-center text-white whitespace-nowrap">
-                Peer visibility
-              </h4>
+              <div className="border border-[#002c19] px-6 py-5 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
+                <h4 className="text-lg font-bold text-center text-white whitespace-nowrap">
+                  Peer visibility
+                </h4>
+              </div>
             </div>
           </div>
         </section>
 
-        <div className="w-full max-w-[900px] mx-auto px-4 md:px-8 py-5 transition-all duration-300 hover:scale-[1.02]">
-          <div className="bg-white border border-gray-200 rounded-3xl px-8 md:px-12 py-7 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
-            <p className="text-xl md:text-xl font-medium text-[#002c19] text-center md:text-left">
-              The pipeline that philanthropy has been missing
-            </p>
-
-            <Link
-              href="/the-missing-layer"
-              className="inline-flex items-center justify-center h-[44px] px-10 rounded-sm font-semibold text-base bg-[#002c19] text-white hover:bg-[#1C5945] whitespace-nowrap transition-all duration-300 hover:text-white hover:scale-105"
-            >
-              Read our report
-            </Link>
-          </div>
-        </div>
-
-        <section className="pt-24 pb-20 px-4 md:px-12 lg:px-24 bg-white w-full">
+        <section className="pt-8 md:pt-10 pb-20 px-4 md:px-12 lg:px-24 bg-white w-full">
           <div className="max-w-[1200px] mx-auto text-center text-[#002c19] flex flex-col items-center">
             {/* Section Header */}
             {/* <div className="flex flex-col items-center justify-center gap-2 mb-8">
@@ -91,14 +69,13 @@ export default function ProgramOverviewTest() {
 
               <div className="flex-1 text-center md:text-left flex flex-col justify-center w-full px-4 sm:px-0">
                 <h3 className="text-sm sm:text-[17px] md:text-lg font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-relaxed tracking-[0.01em]">
-                  Each year, we curate an index of nonprofit founders under 30
+                  Each year, we curate an index of 100 leading nonprofit founders under 30
                   called the TRIIBE I00.
                 </h3>
 
                 <h3 className="text-sm sm:text-[17px] md:text-lg font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-relaxed tracking-[0.01em]">
                   <p>
-                    Our 2025 fellows spanned 23 countries, represented 653 years
-                    of nonprofit leadership,
+                    In 2025, these founders spanned 23 countries, represented 653 years of nonprofit leadership,
                   </p>{" "}
                   and collectively raised $15.5M.
                 </h3>
@@ -107,6 +84,21 @@ export default function ProgramOverviewTest() {
                   Measured by Purposefy, every dollar donated yields $3.60 in
                   social return.
                 </div>
+              </div>
+            </div>
+
+            <div className="w-full max-w-[900px] mx-auto px-4 md:px-8 py-5 transition-all duration-300 hover:scale-[1.02]">
+              <div className="bg-white border border-gray-200 rounded-3xl px-8 md:px-12 py-7 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+                <p className="text-xl md:text-xl font-medium text-[#002c19] text-center md:text-left">
+                  The pipeline that philanthropy has been missing
+                </p>
+
+                <Link
+                  href="/the-missing-layer"
+                  className="inline-flex items-center justify-center h-[44px] px-10 rounded-sm font-semibold text-base bg-[#002c19] text-white hover:bg-[#1C5945] whitespace-nowrap transition-all duration-300 hover:text-white hover:scale-105"
+                >
+                  Read our report
+                </Link>
               </div>
             </div>
 
