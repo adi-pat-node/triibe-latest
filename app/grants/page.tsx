@@ -97,7 +97,7 @@ export default function GrantsPage() {
               className="h-auto w-full max-w-[390px] brightness-0 invert"
             />
             <h1 className="mt-9 max-w-[640px] text-5xl font-bold leading-[1.05] tracking-[-0.045em] sm:text-6xl lg:text-[68px]">
-              The grant platform built for next-gen founders
+              The grant platform built for young founders
             </h1>
             <p className="mt-7 max-w-[650px] text-lg leading-8 text-white/80 md:text-xl">
               Most grants are not publicly posted. TRIIBE Grants helps you find

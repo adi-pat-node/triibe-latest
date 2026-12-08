@@ -8,9 +8,6 @@ import {
   Calendar,
   Clock,
   Share,
-  ChevronLeft,
-  ChevronRight,
-  Users,
 } from "lucide-react";
 
 export default function MediaEventsList() {
@@ -37,7 +34,6 @@ export default function MediaEventsList() {
           const endDate = new Date(entry.event.end_at);
           const now = new Date();
 
-          // Calculate days ago
           const diffTime = Math.abs(now.getTime() - endDate.getTime());
           const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
           const isPast = endDate < now;
@@ -59,7 +55,6 @@ export default function MediaEventsList() {
               new Date(entry.event.end_at) > new Date() ? "open" : "closed",
             isPast: isPast,
             daysAgo: diffDays,
-            guestCount: entry.guestCount ?? null,
           };
         });
 
@@ -72,22 +67,6 @@ export default function MediaEventsList() {
     };
     loadEvents();
   }, []);
-
-  const months = [
-    "January",
-    "February",
-    "March",
-    "April",
-    "May",
-    "June",
-    "July",
-    "August",
-    "September",
-    "October",
-    "November",
-    "December",
-  ];
-  const currentMonthName = months[viewDate.getMonth()];
 
   const today = new Date();
   today.setHours(0, 0, 0, 0);
@@ -105,14 +84,6 @@ export default function MediaEventsList() {
       }
       return new Date(a.isoStart).getTime() - new Date(b.isoStart).getTime();
     });
-
-  const handleMonthSelect = (monthIndex: number) => {
-    const newDate = new Date(viewDate);
-    newDate.setMonth(monthIndex);
-    newDate.setFullYear(calendarYear);
-    setViewDate(newDate);
-    setIsCalendarOpen(false);
-  };
 
   const formatDisplayRange = (startStr: string, endStr: string) => {
     const start = new Date(startStr);
@@ -139,13 +110,13 @@ export default function MediaEventsList() {
             <div className="flex gap-2">
               <button
                 onClick={() => setEventView("upcoming")}
-                className={`px-5 py-2 rounded-sm h-[44px]   ${eventView === "upcoming" ? "bg-[#1C5945] text-white font-medium" : "bg-white border text-[#002c19]/80"}`}
+                className={`px-5 py-2 rounded-sm h-[44px] ${eventView === "upcoming" ? "bg-[#1C5945] text-white font-medium" : "bg-white border text-[#002c19]/80"}`}
               >
                 Upcoming
               </button>
               <button
                 onClick={() => setEventView("past")}
-                className={`px-5 py-2 rounded-sm h-[44px]  ${eventView === "past" ? "bg-[#1C5945] text-white font-medium" : "bg-white border text-[#002c19]/80"}`}
+                className={`px-5 py-2 rounded-sm h-[44px] ${eventView === "past" ? "bg-[#1C5945] text-white font-medium" : "bg-white border text-[#002c19]/80"}`}
               >
                 Past
               </button>
@@ -155,7 +126,7 @@ export default function MediaEventsList() {
                 <button
                   key={type}
                   onClick={() => setFilter(type)}
-                  className={`px-5 py-2 rounded-sm h-[44px]   ${filter === type ? "bg-[#1C5945] text-white font-medium" : "bg-white border text-[#002c19]/80"}`}
+                  className={`px-5 py-2 rounded-sm h-[44px] ${filter === type ? "bg-[#1C5945] text-white font-medium" : "bg-white border text-[#002c19]/80"}`}
                 >
                   {type}
                 </button>
@@ -164,7 +135,13 @@ export default function MediaEventsList() {
           </div>
         </div>
 
-        <div className="space-y-6 min-h-[200px]">
+        <div
+          className={`space-y-6 min-h-[200px] ${
+            !loading && filteredEvents.length > 0
+              ? "max-h-[600px] overflow-y-auto pr-2"
+              : ""
+          }`}
+        >
           {loading ? (
             <p>Loading...</p>
           ) : filteredEvents.length > 0 ? (
@@ -205,15 +182,6 @@ export default function MediaEventsList() {
                           <MapPin size={14} className="text-[#002c19]/80" />
                           <span>{event.location}</span>
                         </div>
-                        {/* GUEST COUNT */}
-                        <div className="flex items-center gap-2 text-sm text-[#002c19]/80">
-                          <Users size={14} className="text-[#002c19]/80" />
-                          <span>
-                            {event.guestCount !== null
-                              ? `${event.guestCount} ${event.isPast ? "went" : "going"}`
-                              : "Guest count hidden"}
-                          </span>
-                        </div>
                       </div>
                     </div>
 
@@ -243,6 +211,7 @@ export default function MediaEventsList() {
                         <a
                           href={event.lumaUrl || "#"}
                           target="_blank"
+                          rel="noopener noreferrer"
                           onClick={(e) => e.stopPropagation()}
                           className="w-full md:w-[180px] py-3 bg-[#002C19] text-white rounded-sm h-[44px] font-bold text-center inline-flex items-center justify-center"
                         >

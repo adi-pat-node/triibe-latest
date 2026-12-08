@@ -1,24 +1,16 @@
-"use client";
-
-import { usePathname } from "next/navigation";
 import CTASection from "@/components/cta";
 
 const footerColumns = [
-  /* {
-    title: "For applicants",
-    links: [
-      { label: "Apply Now", href: "/apply" },
-      { label: "Fellowship Details", href: "/fellowship" },
-      { label: "FAQ", href: "/fellowship#faqFellowship" },
-    ],
-  }, */
   {
     title: "About",
     links: [
       { label: "Team", href: "/about" },
       { label: "Fellows", href: "/100" },
-      { label: "Ventures", href: "/ventures" },
-      /* { label: "Privacy policy", href: "/index/privacy" }, */
+      {
+        label: "Ventures",
+        href: "https://www.triibeventures.com",
+        target: "_blank",
+      },
     ],
   },
   {
@@ -29,16 +21,12 @@ const footerColumns = [
         href: "https://donate.rayzeapp.com/orgs/tIbe07j0XKkLQezHHXoz",
         target: "_blank",
       },
-
       { label: "Contact", href: "mailto:partnerships@triibe.org" },
     ],
   },
 ];
 
 export default function Footer() {
-  const pathname = usePathname();
-  const isVenturesPage = pathname?.replace(/\/$/, "") === "/ventures";
-
   return (
     <>
       <CTASection />
@@ -61,21 +49,19 @@ export default function Footer() {
                   {column.title}
                 </h3>
                 <nav className="flex flex-col items-start gap-2">
-                  {column.links
-                    .filter((link) => !(isVenturesPage && link.href === "/ventures"))
-                    .map((link, linkIndex) => (
-                      <a
-                        key={linkIndex}
-                        href={link.href}
-                        {...(link.target && {
-                          target: link.target,
-                          rel: "noopener noreferrer",
-                        })}
-                        className="font-normal text-[#002c19]/80 text-sm tracking-[0] leading-5 hover:text-black transition-colors"
-                      >
-                        {link.label}
-                      </a>
-                    ))}
+                  {column.links.map((link, linkIndex) => (
+                    <a
+                      key={linkIndex}
+                      href={link.href}
+                      {...(link.target && {
+                        target: link.target,
+                        rel: "noopener noreferrer",
+                      })}
+                      className="font-normal text-[#002c19]/80 text-sm tracking-[0] leading-5 hover:text-black transition-colors"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
                 </nav>
               </div>
             ))}
@@ -98,15 +84,6 @@ export default function Footer() {
               </a>
             </div>
           </div>
-
-          {/* <div className="w-full">
-            <p className="font-normal text-[#002c19]/80 text-xs md:text-sm tracking-[0] leading-5">
-              United World Leaders exercises no operational control over and
-              assumes no responsibility for the activities of TRIIBE. TRIIBE is
-              not authorized to legally bind United World Leaders or any of its
-              representatives.
-            </p>
-          </div> */}
 
           <div className="flex flex-col md:flex-row items-center justify-between w-full border-t border-gray-200 pt-4 pb-4 gap-4">
             <p className="font-normal text-[#002c19]/80 text-sm tracking-[0] leading-5">

@@ -38,7 +38,11 @@ export default function Header() {
               { name: "Summit", href: "/summit" },
               { name: "TRIIBE I00", href: "/100" },
               { name: "TRIIBE Talk", href: "/talk" },
-              { name: "TRIIBE Grants", href: "/grants" },
+
+              /* { name: "TRIIBE Grants", href: "/grants" }, */
+
+              /* { name: "Fellowship", href: "/fellowship" }, */
+
               { name: "About Us", href: "/about" },
             ].map((link) => (
               <a
@@ -95,7 +99,11 @@ export default function Header() {
             { name: "Summit", href: "/summit" },
             { name: "TRIIBE I00", href: "/100" },
             { name: "TRIIBE Talk", href: "/talk" },
-            { name: "TRIIBE Grants", href: "/grants" },
+
+            /* { name: "TRIIBE Grants", href: "/grants" }, */
+
+            /* { name: "Fellowship", href: "/fellowship" }, */
+
             { name: "About Us", href: "/about" },
           ].map((link) => (
             <a

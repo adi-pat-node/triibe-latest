@@ -165,11 +165,10 @@ export default function TriibeTalkGuidePage() {
               TRIIBE Talk format
             </h2>
             <p className="text-lg leading-relaxed opacity-90">
-              A TRIIBE Talk is a moderated, intergenerational conversation
-              featuring next-gen voices. TRIIBE Talks are designed to be
-              adaptable. They can take place in universities, community spaces,
-              offices, or public venues of any size, as long as the format
-              remains intact.
+              A TRIIBE Talk is a moderated, intergenerational fireside chat with
+              two guests, designed to be adaptable. They can take place in
+              universities, community spaces, offices, or public venues of any
+              size, as long as the format remains intact.
             </p>
           </div>
 
@@ -185,9 +184,9 @@ export default function TriibeTalkGuidePage() {
             </p>
             <ol className="list-decimal pl-5 space-y-3 opacity-90 text-lg">
               <li>
-                Each TRIIBE Talk follows the core format: at least two next-gen
-                voices (preferrably nonprofit founders) and one moderator under
-                the age of 30.
+                Each TRIIBE Talk follows the core format: two voices from two
+                different generations (preferably including a nonprofit founder)
+                and one moderator.
               </li>
               <li>
                 TRIIBE Talks can focus on topics so long as they remain
@@ -346,11 +345,10 @@ export default function TriibeTalkGuidePage() {
                       <td className="p-4 whitespace-nowrap font-medium">
                         0:15 - 0:45
                       </td>
-                      <td className="p-4 font-medium">Moderated panel</td>
+                      <td className="p-4 font-medium">Fireside chat</td>
                       <td className="p-4">
-                        Thirty minutes typically allows for two
-                        questions, with speakers responding for approximately
-                        three minutes each.
+                        Thirty minutes conversation, with speakers responding to
+                        each question for approximately three minutes at a time.
                       </td>
                     </tr>
                     <tr className="border-b border-[#002c19]/10">
@@ -363,7 +361,7 @@ export default function TriibeTalkGuidePage() {
                         directly with the speakers.
                       </td>
                     </tr>
-                    
+
                     <tr className="border-b border-[#002c19]/10">
                       <td className="p-4 whitespace-nowrap font-medium">
                         0:55 - 1:00
@@ -389,7 +387,7 @@ export default function TriibeTalkGuidePage() {
               <p className="text-sm italic opacity-75 mt-2">
                 Additional note: If you&apos;re planning to host two TRIIBE
                 Talks, allow for a 15 minute break after Q&A, then continue with
-                the second 30 minute panel before community building.
+                the second 30 minute fireside chat before community building.
               </p>
             </div>
           </div>
@@ -571,39 +569,38 @@ export default function TriibeTalkGuidePage() {
                 Immediately following the TRIIBE Talk, hosts are encouraged to
                 allow time for informal discussion so attendees and speakers can
                 continue the dialogue. Hosts should also share photos or
-                recordings, including a group photo of the panelists, with
-                TRIIBE.
+                recordings, including a group photo of all speakers.
               </p>
-              <p className="text-lg leading-relaxed opacity-90">
+              {/* <p className="text-lg leading-relaxed opacity-90">
                 Before leaving the venue, please help reset the space and ensure
                 it is left as it was found. TRIIBE Talks rely on the generosity
                 of community spaces, universities, and partners. Caring for the
                 venue helps ensure these spaces can continue hosting future
                 TRIIBE Talks.
-              </p>
+              </p> */}
             </div>
 
             <div className="space-y-6 bg-[#002c19] text-white p-8 md:p-12 rounded-2xl shadow-xl flex flex-col items-start">
               <h2 className="text-3xl md:text-4xl font-bold pb-2">
                 Continuing the TRIIBE movement
               </h2>
-              <p className="text-lg leading-relaxed opacity-90">
+              {/* <p className="text-lg leading-relaxed opacity-90">
                 We are the most interconnected generation in history. Ideas,
                 stories, and solutions travel across borders faster than ever
                 before. A single conversation may inspire a room. But when
                 conversations happen across cities, campuses, communities,
                 countries, and continents, they begin to shape a movement.
-              </p>
+              </p> */}
               <p className="text-lg leading-relaxed opacity-90">
-                TRIIBE Talks create space for next-gen voices to share ideas
-                before we are defined by labels or limited by background,
+                TRIIBE Talks create space for future generations to share ideas
+                before they are defined by labels or limited by background,
                 whether by geography, race, religion, or circumstance.
               </p>
               <p className="text-lg leading-relaxed opacity-90">
                 If hosting a TRIIBE Talk is a spark, founding a TRIIBE Branch is
                 the fuel. If your community is ready to support
                 philentrepreneurs, TRIIBE is here to help you establish a branch
-                and channel capital to next-gen nonprofit founders.
+                and channel capital to local nonprofit founders under 30.
               </p>
 
               <Link

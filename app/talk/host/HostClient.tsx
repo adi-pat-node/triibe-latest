@@ -21,7 +21,6 @@ interface Speaker {
   role: string;
   organisation: string;
   linkedin: string;
-  category: "Next-Gen" | "";
 }
 
 interface FormData {
@@ -49,7 +48,7 @@ const HostEventPage = () => {
   const [dateTouched, setDateTouched] = useState(false);
   const [speakerLinkedinTouched, setSpeakerLinkedinTouched] = useState<
     boolean[]
-  >([false]);
+  >([false, false]);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
   const venueInputRef = useRef<HTMLInputElement>(null);
@@ -131,7 +130,12 @@ const HostEventPage = () => {
         role: "",
         organisation: "",
         linkedin: "",
-        category: "Next-Gen",
+      },
+      {
+        name: "",
+        role: "",
+        organisation: "",
+        linkedin: "",
       },
     ],
   });
@@ -203,34 +207,6 @@ const HostEventPage = () => {
   const nextStep = () => setStep((s) => Math.min(s + 1, 4));
   const prevStep = () => setStep((s) => Math.max(s - 1, 1));
 
-  const addSpeaker = () => {
-    if (formData.speakers.length < 4) {
-      setFormData({
-        ...formData,
-        speakers: [
-          ...formData.speakers,
-          {
-            name: "",
-            role: "",
-            organisation: "",
-            linkedin: "",
-            category: "",
-          },
-        ],
-      });
-      setSpeakerLinkedinTouched([...speakerLinkedinTouched, false]);
-    } else {
-      alert("Maximum of 4 speakers allowed.");
-    }
-  };
-
-  const removeSpeaker = (index: number) => {
-    const updatedSpeakers = formData.speakers.filter((_, i) => i !== index);
-    const updatedTouched = speakerLinkedinTouched.filter((_, i) => i !== index);
-    setFormData({ ...formData, speakers: updatedSpeakers });
-    setSpeakerLinkedinTouched(updatedTouched);
-  };
-
   const updateSpeaker = (
     index: number,
     field: keyof Speaker,
@@ -274,27 +250,6 @@ const HostEventPage = () => {
   return (
     <main className=" min-h-screen ">
       <Header />
-
-      {/* {submitSuccess && (
-        <div className="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center gap-6 px-4">
-          <div className="w-16 h-16 rounded-full bg-[#D1FAE5] flex items-center justify-center">
-            <CircleCheckBig size={32} className="text-[#002c19]/80" />
-          </div>
-          <h2 className="text-2xl font-bold text-[#002C19] text-center">
-            Request Submitted!
-          </h2>
-          <p className="text-gray-500 text-center max-w-sm">
-            Thank you! We've received your event request and will be in touch
-            soon.
-          </p>
-          <button
-            onClick={() => window.history.back()}
-            className="px-8 py-4 bg-[#1C5945] text-white font-bold rounded-2xl hover:opacity-90 transition-all"
-          >
-            Back to Events
-          </button>
-        </div>
-      )} */}
 
       <section className="pt-20  px-4 md:px-25 lg:px-50 bg-white">
         <div>
@@ -629,153 +584,65 @@ const HostEventPage = () => {
                         Speakers *
                       </label>
                     </div>
-                    {formData.speakers.map((s, i) => {
-                      const isLastSpeaker = i === formData.speakers.length - 1;
-                      const isFirstSpeaker = i === 0;
+                    {formData.speakers.map((s, i) => (
+                      <div
+                        key={i}
+                        className="p-6 bg-[#F9FAFB] rounded-3xl border border-gray-100 space-y-4 mb-4"
+                      >
+                        <div className="text-xs font-medium text-[#002c19] tracking-wide px-1">
+                          <span>Speaker {i + 1}</span>
+                        </div>
 
-                      return (
-                        <div
-                          key={i}
-                          className="p-6 bg-[#F9FAFB] rounded-3xl border border-gray-100 space-y-4 mb-4"
-                        >
-                          <div className="flex flex-col md:flex-row justify-between md:items-center gap-3 md:gap-0 text-xs font-medium text-[#002c19] tracking-wide px-1">
-                            <span>Speaker {i + 1} </span>
-                            <span className="text-[#002c19]">
-                              {isFirstSpeaker
-                                ? "Next-Gen"
-                                : s.category === "Next-Gen"
-                                  ? "Next-Gen"
-                                  : ""}
-                            </span>
-                          </div>
-
-                          <div className="space-y-3">
+                        <div className="space-y-3">
+                          <input
+                            className="w-full p-4 text-sm rounded-xl border border-gray-200 bg-white outline-none focus:ring-1 focus:ring-black text-[#002c19] placeholder:text-[#002c19]/80 "
+                            placeholder="Speaker name"
+                            value={s.name}
+                            onChange={(e) =>
+                              updateSpeaker(i, "name", e.target.value)
+                            }
+                          />
+                          <input
+                            className="w-full p-4 text-sm rounded-xl border border-gray-200 bg-white outline-none focus:ring-1 focus:ring-black text-[#002c19] placeholder:text-[#002c19]/80"
+                            placeholder="Title / Role"
+                            value={s.role}
+                            onChange={(e) =>
+                              updateSpeaker(i, "role", e.target.value)
+                            }
+                          />
+                          <input
+                            className="w-full p-4 text-sm rounded-xl border border-gray-200 bg-white outline-none focus:ring-1 focus:ring-black placeholder:text-[#002c19]/80 text-[#002c19]"
+                            placeholder="Organization"
+                            value={s.organisation}
+                            onChange={(e) =>
+                              updateSpeaker(i, "organisation", e.target.value)
+                            }
+                          />
+                          <div className="flex flex-col gap-1">
                             <input
-                              className="w-full p-4 text-sm rounded-xl border border-gray-200 bg-white outline-none focus:ring-1 focus:ring-black text-[#002c19] placeholder:text-[#002c19]/80 "
-                              placeholder="Speaker name"
-                              value={s.name}
-                              onChange={(e) =>
-                                updateSpeaker(i, "name", e.target.value)
-                              }
-                            />
-                            <input
-                              className="w-full p-4 text-sm rounded-xl border border-gray-200 bg-white outline-none focus:ring-1 focus:ring-black text-[#002c19] placeholder:text-[#002c19]/80"
-                              placeholder="Title / Role"
-                              value={s.role}
-                              onChange={(e) =>
-                                updateSpeaker(i, "role", e.target.value)
-                              }
-                            />
-                            <input
+                              type="url"
                               className="w-full p-4 text-sm rounded-xl border border-gray-200 bg-white outline-none focus:ring-1 focus:ring-black placeholder:text-[#002c19]/80 text-[#002c19]"
-                              placeholder="Organization"
-                              value={s.organisation}
-                              onChange={(e) =>
-                                updateSpeaker(i, "organisation", e.target.value)
-                              }
+                              placeholder="https://www.linkedin.com/in/username"
+                              value={s.linkedin}
+                              onChange={(e) => {
+                                updateSpeaker(i, "linkedin", e.target.value);
+                                const updated = [...speakerLinkedinTouched];
+                                updated[i] = true;
+                                setSpeakerLinkedinTouched(updated);
+                              }}
                             />
-                            <div className="flex flex-col gap-1">
-                              <input
-                                type="url"
-                                className="w-full p-4 text-sm rounded-xl border border-gray-200 bg-white outline-none focus:ring-1 focus:ring-black placeholder:text-[#002c19]/80 text-[#002c19]"
-                                placeholder="https://www.linkedin.com/in/username"
-                                value={s.linkedin}
-                                onChange={(e) => {
-                                  updateSpeaker(i, "linkedin", e.target.value);
-                                  const updated = [...speakerLinkedinTouched];
-                                  updated[i] = true;
-                                  setSpeakerLinkedinTouched(updated);
-                                }}
-                              />
-                              {speakerLinkedinTouched[i] &&
-                                s.linkedin.length > 0 &&
-                                !isLinkedinValid(s.linkedin) && (
-                                  <p className="text-red-500 text-xs font-medium ml-1 animate-in fade-in slide-in-from-top-1">
-                                    Please enter a valid LinkedIn URL (e.g.
-                                    https://www.linkedin.com/in/username)
-                                  </p>
-                                )}
-                            </div>
-                          </div>
-
-                          {!isFirstSpeaker && (
-                            <div className="flex flex-col gap-4 pt-2">
-                              <div className="flex flex-col md:flex-row gap-4 md:gap-6">
-                                {[{ id: "Next-Gen", label: "Next-Gen" }].map(
-                                  (option) => (
-                                    <label
-                                      key={option.id}
-                                      className="flex items-center gap-2 cursor-pointer group"
-                                    >
-                                      <div className="relative flex items-center justify-center">
-                                        <input
-                                          type="radio"
-                                          name={`category-${i}`}
-                                          checked={s.category === option.id}
-                                          onChange={() => {}}
-                                          onClick={(e) => {
-                                            if (s.category === option.id) {
-                                              updateSpeaker(i, "category", "");
-                                            } else {
-                                              updateSpeaker(
-                                                i,
-                                                "category",
-                                                option.id,
-                                              );
-                                            }
-                                          }}
-                                          className="peer appearance-none w-4 h-4 border border-gray-400 rounded-full checked:border-black transition-all"
-                                        />
-                                        <div className="absolute w-2 h-2 rounded-full bg-black opacity-0 peer-checked:opacity-100 transition-opacity" />
-                                      </div>
-                                      <span
-                                        className={`text-sm ${
-                                          s.category === option.id
-                                            ? "text-[#002c19] font-medium"
-                                            : "text-gray-500"
-                                        }`}
-                                      >
-                                        {option.label}
-                                      </span>
-                                    </label>
-                                  ),
-                                )}
-                              </div>
-                            </div>
-                          )}
-
-                          <div className="flex justify-between items-center pt-1">
-                            <div>
-                              {!isFirstSpeaker && (
-                                <button
-                                  type="button"
-                                  onClick={() => removeSpeaker(i)}
-                                  className="text-red-400 hover:text-red-600 font-bold text-sm transition-all"
-                                >
-                                  − Remove Speaker
-                                </button>
+                            {speakerLinkedinTouched[i] &&
+                              s.linkedin.length > 0 &&
+                              !isLinkedinValid(s.linkedin) && (
+                                <p className="text-red-500 text-xs font-medium ml-1 animate-in fade-in slide-in-from-top-1">
+                                  Please enter a valid LinkedIn URL (e.g.
+                                  https://www.linkedin.com/in/username)
+                                </p>
                               )}
-                            </div>
-                            {isLastSpeaker && (
-                              <button
-                                type="button"
-                                onClick={addSpeaker}
-                                disabled={formData.speakers.length >= 4}
-                                className={`font-bold text-sm transition-all ${
-                                  formData.speakers.length >= 4
-                                    ? "text-[#002c19]/80 cursor-not-allowed"
-                                    : "text-[#1C5945] hover:opacity-80"
-                                }`}
-                              >
-                                {formData.speakers.length >= 4
-                                  ? "Only 4 speakers allowed"
-                                  : "+ Add Speaker"}
-                              </button>
-                            )}
                           </div>
                         </div>
-                      );
-                    })}
+                      </div>
+                    ))}
                   </div>
                 </div>
               )}

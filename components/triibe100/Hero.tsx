@@ -43,7 +43,7 @@ export default function Hero() {
     Our annual index of nonprofit founders under 30 to know.
   </p>
   <p style={{ margin: "12px 0 0" }}>
-    Measured by Purposefy, every dollar donated to these next-gen philentrepreneurs yields $3.60 in social return.
+    Measured by Purposefy, every dollar donated yields $3.60 in social return.
   </p>
 </div>
       </div>

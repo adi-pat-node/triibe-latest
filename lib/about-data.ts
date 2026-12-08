@@ -12,7 +12,7 @@ export const csuite: Person[] = [
     role: "Founder & CEO",
     imagePath: "/images/team/KyleMatthys.jpeg",
     description:
-      "After graduating from Middlebury College, I found myself well versed in all that money could buy, and more interested in what it couldn't. Having co-captained Team USA's Botball robotics team to win globals, patented 3D Graphene sensors, and worked with different climate technologies (thermoelectric cooling systems to Lithium-Sulfur chemistry batteries) in the US and Dubai, I pivoted into the philanthropic sector to solve the problem that had shut down my best friend's foundation (a story for a call to anyone interested in nonprofit startups).\n\nTRIIBE is the pipeline that philanthropy has been missing, backing the top 1% of nonprofit founders under 30 with direct funding, operational support, and visibility. Our annual index features 100 fellows spanning 23 countries, who have led their nonprofits for an average of 6.5 years and together raised $15.5M in 2025. Measured by Purposefy, every dollar donated to these next-gen philentrepreneurs yields $3.60 in social return.\n\nOn this journey, I've had the privilege of serving as MC for the UN's Digital Cooperation Day during UNGA and as speaker for the Nelson Mandela Foundation's UNSSC Forum. Along the way, I have also hosted a sold-out black-tie gala in NYC, spoken at forums across Davos, China, and London, and seen our work featured in The New York Times.\n\nOutside of TRIIBE, I am rediscovering the joys of poetry, solving sudoku puzzles, and spending my time sorting jelly beans into individual colors. In a past life, I endured for 13 years to earn my black belt (teaching for the last 3), and traveled the world both singing and playing the oboe (albums on Spotify!). If you spent the time to read this, then with gratitude, please feel free to email me at kyle@triibe.org to connect.",
+      "Kyle Matthys is the founder and CEO of TRIIBE. A Middlebury graduate, he previously co-captained Team USA's Botball robotics team to a global win, received a patent in 3D graphene sensors and worked across climate technologies, from thermoelectric cooling to lithium-sulfur batteries. Outside of work, he spent 13 years earning his black belt, teaching for the last three, and has traveled the world singing and playing the oboe, with albums on Spotify. He then turned to philanthropy to solve the problem that shut down his best friend's nonprofit, personally assessing over 400 qualified founders to select the TRIIBE I00. He has since had the honor of serving as MC for the UN's Digital Cooperation AI Summit during UNGA, speaking for the Nelson Mandela Foundation's UNSSC Forum, addressing audiences across Davos, China, New York and London, and having his work featured by The New York Times.",
     linkedIn: "https://www.linkedin.com/in/kylematthys/",
   },
   {
@@ -176,7 +176,7 @@ export const legacyBoard: Person[] = [
     title: "CEO Advisor & Entrepreneur",
     imagePath: "/images/team/stefanavivson.jpeg",
     description:
-      "Stefan Avivson is the CEO and Co-Founder of VOKT, a serial entrepreneur with nearly 30 years of experience, having built 15 companies and exited five. He specializes in business operations, automation, and strategic growth, helping companies connect systems and streamline processes. Beyond VOKT, he advises founders on commercial strategy and customer communication through his Raw Series of books and fosters meaningful professional connections through REASON.",
+      "Stefan Avivson is a serial entrepreneur, CEO advisor and author. Having been through 15 startups, five exits and two bankruptcies, he brings firsthand experience of building, scaling, selling and losing businesses. His expertise in commercial strategy, founder psychology, traction and growth brings a practical entrepreneurial perspective to the fund's investment decisions and portfolio founders. He also serves as Chair of the TRIIBE Legacy Board.",
     linkedIn: "https://www.linkedin.com/in/avivson/",
   },
   /* {
@@ -391,28 +391,33 @@ export const legacyBoard: Person[] = [
     name: "Iva Kaufman",
     title: "Principal, Iva Kaufman Associates",
     imagePath: "/images/summit/IvaKaufman.jpg",
-    description: "Iva Kaufman is a philanthropy and social impact strategist specializing in nonprofit management, foundation advising, and sustainable development. Through Iva Kaufman Associates, she advises businesses, foundations, and nonprofits on initiatives promoting gender equality, environmental sustainability, and community development. Her work connects financial resources with meaningful social outcomes, supporting women’s advancement, conservation, and cultural initiatives. She also contributes to international development and peacebuilding efforts, including engagement with the United Nations High-Level Political Forum.",
+    description:
+      "Iva Kaufman is a philanthropy and social impact strategist specializing in nonprofit management, foundation advising, and sustainable development. Through Iva Kaufman Associates, she advises businesses, foundations, and nonprofits on initiatives promoting gender equality, environmental sustainability, and community development. Her work connects financial resources with meaningful social outcomes, supporting women’s advancement, conservation, and cultural initiatives. She also contributes to international development and peacebuilding efforts, including engagement with the United Nations High-Level Political Forum.",
     linkedIn: "https://www.linkedin.com/in/iva-kaufman-b08242a/",
   },
   {
     name: "Christina Habib",
-    title: "Former Chief Insight Officer, Unilever; previously P&G, MSD and Booz Allen",
+    title:
+      "Former Chief Insight Officer, Unilever; previously P&G, MSD and Booz Allen",
     imagePath: "/images/summit/ChristinaHabib.png",
-    description: "Christina Habib is a senior business and insights leader with extensive experience in consumer strategy, innovation, and corporate governance. As Chief Insights Officer for Unilever’s Beauty & Wellbeing business, she leads consumer insights that inform brand strategy, innovation, and business growth. She also serves as a Non-Executive Director and Supervisory Board Member at MSD, contributing to governance, risk oversight, financial diligence, portfolio transformation, and executive succession decisions. Her work spans strategic leadership, organisational transformation, and stakeholder engagement across global businesses.",
+    description:
+      "Christina Habib is a senior business and insights leader with extensive experience in consumer strategy, innovation, and corporate governance. As Chief Insights Officer for Unilever’s Beauty & Wellbeing business, she leads consumer insights that inform brand strategy, innovation, and business growth. She also serves as a Non-Executive Director and Supervisory Board Member at MSD, contributing to governance, risk oversight, financial diligence, portfolio transformation, and executive succession decisions. Her work spans strategic leadership, organisational transformation, and stakeholder engagement across global businesses.",
     linkedIn: "https://www.linkedin.com/in/christina-habib/",
   },
   {
     name: "Isla Moon",
     title: "Founder, Library of Alexandria",
     imagePath: "/images/summit/IslaMoon.jpg",
-    description: "Isla Moon is an entrepreneur, artist, and cultural strategist working at the intersection of technology, ecology, and the arts. She founded Beauty Will Save the World, a donor-advised fund supporting initiatives that advance human dignity, ecological harmony, and cultural renewal through strategic philanthropy and creative collaboration. She also leads the Library of Alexandria, focused on preserving human knowledge through long-term archival technology, and works on biodiversity and regenerative design initiatives through BioDiversity Arc. Her work brings together artists, technologists, and changemakers to connect innovation with cultural preservation and environmental stewardship.",
+    description:
+      "Isla Moon is an entrepreneur, artist, and cultural strategist working at the intersection of technology, ecology, and the arts. She founded Beauty Will Save the World, a donor-advised fund supporting initiatives that advance human dignity, ecological harmony, and cultural renewal through strategic philanthropy and creative collaboration. She also leads the Library of Alexandria, focused on preserving human knowledge through long-term archival technology, and works on biodiversity and regenerative design initiatives through BioDiversity Arc. Her work brings together artists, technologists, and changemakers to connect innovation with cultural preservation and environmental stewardship.",
     linkedIn: "https://www.linkedin.com/in/kelsey-candra-moon-9a7021212/",
   },
   {
     name: "Jay Rosenzweig",
     title: "CEO, Rosenzweig & Company Inc.",
     imagePath: "/images/summit/JayRosenzweig.jpg",
-    description: "Jay Rosenzweig is an entrepreneur, leadership strategist, investor, and trained lawyer with over two decades of experience advising businesses on executive search, leadership development, and organisational growth. He founded Rosenzweig & Company in 2004, building an international executive search and leadership advisory firm serving global corporations, private equity firms, and emerging businesses. He is also a Senior Fellow at the University of Toronto's Munk School of Global Affairs & Public Policy and Honorary Chair of the Raoul Wallenberg Centre for Human Rights. A longtime advocate for gender equality, Jay created the annual Rosenzweig Report on Women in Leadership, tracking women's representation in senior corporate roles. He was awarded the King Charles III Coronation Medal in 2025 for his contributions to public life.",
+    description:
+      "Jay Rosenzweig is an entrepreneur, leadership strategist, investor, and trained lawyer with over two decades of experience advising businesses on executive search, leadership development, and organisational growth. He founded Rosenzweig & Company in 2004, building an international executive search and leadership advisory firm serving global corporations, private equity firms, and emerging businesses. He is also a Senior Fellow at the University of Toronto's Munk School of Global Affairs & Public Policy and Honorary Chair of the Raoul Wallenberg Centre for Human Rights. A longtime advocate for gender equality, Jay created the annual Rosenzweig Report on Women in Leadership, tracking women's representation in senior corporate roles. He was awarded the King Charles III Coronation Medal in 2025 for his contributions to public life.",
     linkedIn: "https://www.linkedin.com/in/jarosenzweig/",
   },
   /* hidden:
@@ -432,7 +437,8 @@ export const locations: LocationEntry[] = [
     mdName: "Kyle Matthys",
     mdImagePath: "/images/team/KyleMatthys.jpeg",
     mdLinkedIn: "https://www.linkedin.com/in/kylematthys/",
-    mdDescription: "After graduating from Middlebury College, I found myself well versed in all that money could buy, and more interested in what it couldn't. Having co-captained Team USA's Botball robotics team to win globals, patented 3D Graphene sensors, and worked with different climate technologies (thermoelectric cooling systems to Lithium-Sulfur chemistry batteries) in the US and Dubai, I pivoted into the philanthropic sector to solve the problem that had shut down my best friend's foundation (a story for a call to anyone interested in nonprofit startups).\n\nTRIIBE is the pipeline that philanthropy has been missing, backing the top 1% of nonprofit founders under 30 with direct funding, operational support, and visibility. Our annual index features 100 fellows spanning 23 countries, who have led their nonprofits for an average of 6.5 years and together raised $15.5M in 2025. Measured by Purposefy, every dollar donated to these next-gen philentrepreneurs yields $3.60 in social return.\n\nOn this journey, I've had the privilege of serving as MC for the UN's Digital Cooperation Day during UNGA and as speaker for the Nelson Mandela Foundation's UNSSC Forum. Along the way, I have also hosted a sold-out black-tie gala in NYC, spoken at forums across Davos, China, and London, and seen our work featured in The New York Times.\n\nOutside of TRIIBE, I am rediscovering the joys of poetry, solving sudoku puzzles, and spending my time sorting jelly beans into individual colors. In a past life, I endured for 13 years to earn my black belt (teaching for the last 3), and traveled the world both singing and playing the oboe (albums on Spotify!). If you spent the time to read this, then with gratitude, please feel free to email me at kyle@triibe.org to connect.",
+    mdDescription:
+      "Kyle Matthys is the founder and CEO of TRIIBE. A Middlebury graduate, he previously co-captained Team USA's Botball robotics team to a global win, received a patent in 3D graphene sensors and worked across climate technologies, from thermoelectric cooling to lithium-sulfur batteries. Outside of work, he spent 13 years earning his black belt, teaching for the last three, and has traveled the world singing and playing the oboe, with albums on Spotify. He then turned to philanthropy to solve the problem that shut down his best friend's nonprofit, personally assessing over 400 qualified founders to select the TRIIBE I00. He has since had the honor of serving as MC for the UN's Digital Cooperation AI Summit during UNGA, speaking for the Nelson Mandela Foundation's UNSSC Forum, addressing audiences across Davos, China, New York and London, and having his work featured by The New York Times.",
     advisoryBoard: [
       /* hidden:
       { name: "Helen Kramer", imagePath: "/images/team/helen-kramer.jpg", role: "Chair" },
@@ -444,42 +450,48 @@ export const locations: LocationEntry[] = [
         name: "Jen Libby",
         imagePath: "/images/team/jen-libby.jpg",
         linkedIn: "https://www.linkedin.com/in/jen-libby-changemaker/",
-        description: "Jen Libby, MSW, LCSW, is a psychotherapist and social entrepreneur with over 20 years of experience supporting adolescents facing mental health challenges. She founded Promly, a youth-focused social platform co-created with Gen Z that combines meaningful peer connections, accessible mental health resources, and youth empowerment. Jen also advocates for online safety and greater accountability from technology companies, engaging policymakers to advance youth mental health and responsible technology. Through Promly, she aims to create safer digital spaces that foster connection, resilience, and positive social impact.",
+        description:
+          "Jen Libby, MSW, LCSW, is a psychotherapist and social entrepreneur with over 20 years of experience supporting adolescents facing mental health challenges. She founded Promly, a youth-focused social platform co-created with Gen Z that combines meaningful peer connections, accessible mental health resources, and youth empowerment. Jen also advocates for online safety and greater accountability from technology companies, engaging policymakers to advance youth mental health and responsible technology. Through Promly, she aims to create safer digital spaces that foster connection, resilience, and positive social impact.",
         title: "Founder & CEO, Promly",
       },
       {
         name: "Wendy Diamond",
         imagePath: "/images/team/wendy-diamond.jpg",
         linkedIn: "https://www.linkedin.com/in/wendydiamond/",
-        description: "Wendy Diamond is a social entrepreneur, impact investor, humanitarian, and bestselling author focused on advancing women’s economic empowerment. She founded the Women’s Entrepreneurship Day Organization (WEDO) in 2013 after witnessing the impact of microfinance on women in Honduras, building a global movement to support women entrepreneurs and promote gender equality. She also founded Animal Fair Media, championing animal rescue and welfare, and works across impact investing, emerging technologies, and women-led businesses to expand opportunities for women and girls worldwide.",
+        description:
+          "Wendy Diamond is a social entrepreneur, impact investor, humanitarian, and bestselling author focused on advancing women’s economic empowerment. She founded the Women’s Entrepreneurship Day Organization (WEDO) in 2013 after witnessing the impact of microfinance on women in Honduras, building a global movement to support women entrepreneurs and promote gender equality. She also founded Animal Fair Media, championing animal rescue and welfare, and works across impact investing, emerging technologies, and women-led businesses to expand opportunities for women and girls worldwide.",
         title: "Founder, WEDO",
       },
       {
         name: "Yvonne Beri",
         imagePath: "/images/team/yvonne-beri.jpg",
         linkedIn: "https://www.linkedin.com/in/yvonneberi/",
-        description: "Yvonne Beri is a private family office advisor with over 20 years of experience in asset management, alternative investments, and strategic business development. She connects investors with opportunities, advises on investment strategy, and supports portfolio development, with a focus on sustainable investing and long-term value creation. Yvonne has also contributed to philanthropy through leadership roles with 100 Women in Finance, supporting nonprofit governance and fundraising, and has engaged with international institutions on sustainability and social impact. Her work brings together investment expertise and global partnerships to align capital with meaningful outcomes.",
+        description:
+          "Yvonne Beri is a private family office advisor with over 20 years of experience in asset management, alternative investments, and strategic business development. She connects investors with opportunities, advises on investment strategy, and supports portfolio development, with a focus on sustainable investing and long-term value creation. Yvonne has also contributed to philanthropy through leadership roles with 100 Women in Finance, supporting nonprofit governance and fundraising, and has engaged with international institutions on sustainability and social impact. Her work brings together investment expertise and global partnerships to align capital with meaningful outcomes.",
         title: "Advisor, Private Family Offices",
       },
       {
         name: "Manuela Welton",
         imagePath: "/images/team/manuela-welton.jfif",
         linkedIn: "https://www.linkedin.com/in/manuelawelton/",
-        description: "Manuela Welton is an educator, facilitator, and human development practitioner with a background in psychology, cross-cultural learning, and holistic practice. She holds a master’s degree in Human Development and Psychology from Harvard University and draws on extensive international travel and studies in movement, somatic practices, and conflict resolution to support personal and collective transformation. Her work focuses on fostering self-awareness, authentic connection, and heart-centered leadership, helping individuals, leaders, and communities navigate change and build stronger relationships.",
+        description:
+          "Manuela Welton is an educator, facilitator, and human development practitioner with a background in psychology, cross-cultural learning, and holistic practice. She holds a master’s degree in Human Development and Psychology from Harvard University and draws on extensive international travel and studies in movement, somatic practices, and conflict resolution to support personal and collective transformation. Her work focuses on fostering self-awareness, authentic connection, and heart-centered leadership, helping individuals, leaders, and communities navigate change and build stronger relationships.",
         title: "Consultant, Organizational and Individual Facilitation",
       },
       {
         name: "Megahan Peterson",
         imagePath: "/images/team/megahan-peterson.jfif",
         linkedIn: "https://www.linkedin.com/in/megahan-peterson-3b6b5012/",
-        description: "Megahan Peterson is a sustainability and impact investment professional with over 15 years of experience helping investors, corporations, and foundations integrate environmental and social considerations into their strategies. As Founder of Ascend Ventures LLC, she advises on ESG strategy, investment due diligence, and sustainability reporting, drawing on experience at MSCI, KPMG, Loomis Sayles, and ISS. At The Family Offices Global, she helps align private capital and philanthropy with long-term sustainability goals, translating complex impact frameworks into practical investment strategies that balance financial risk with measurable social and environmental outcomes.",
+        description:
+          "Megahan Peterson is a sustainability and impact investment professional with over 15 years of experience helping investors, corporations, and foundations integrate environmental and social considerations into their strategies. As Founder of Ascend Ventures LLC, she advises on ESG strategy, investment due diligence, and sustainability reporting, drawing on experience at MSCI, KPMG, Loomis Sayles, and ISS. At The Family Offices Global, she helps align private capital and philanthropy with long-term sustainability goals, translating complex impact frameworks into practical investment strategies that balance financial risk with measurable social and environmental outcomes.",
         title: "CIO, Family Offices Global",
       },
       {
         name: "Cassandra Seidenfeld",
         imagePath: "/images/team/cassandra-seidenfeld.jfif",
         linkedIn: "https://www.linkedin.com/in/cassandra-seidenfeld-01b88452/",
-        description: "Cassandra is the Founder and CEO of Luxury Level Consultants, LLC, a New York-based consulting firm, and an Angel Investor. A dedicated philanthropist and humanitarian, she focuses her advocacy on human rights, particularly the eradication of human trafficking and the protection of women and girls.\n\nShe serves on the boards of several prominent organizations, including The Heavenly HARVST and on the National Advisory Board of The Sphinx Organization [Former National Board Member].\n\nCassandra has been recognized with the Women4Empowerment Gold Medal of Honor for her humanitarian work. She is also a Global Real Estate Advisor with The Corcoran Group, serving New York City and global markets.\n\nPassionate about giving back, Cassandra has organized and supported numerous charitable events for over two decades throughout New York City and the Hamptons.",
+        description:
+          "Cassandra is the Founder and CEO of Luxury Level Consultants, LLC, a New York-based consulting firm, and an Angel Investor. A dedicated philanthropist and humanitarian, she focuses her advocacy on human rights, particularly the eradication of human trafficking and the protection of women and girls.\n\nShe serves on the boards of several prominent organizations, including The Heavenly HARVST and on the National Advisory Board of The Sphinx Organization [Former National Board Member].\n\nCassandra has been recognized with the Women4Empowerment Gold Medal of Honor for her humanitarian work. She is also a Global Real Estate Advisor with The Corcoran Group, serving New York City and global markets.\n\nPassionate about giving back, Cassandra has organized and supported numerous charitable events for over two decades throughout New York City and the Hamptons.",
         title:
           "Global Real Estate Advisor and CEO, Luxury Level Consultants LLC",
       },
@@ -487,14 +499,16 @@ export const locations: LocationEntry[] = [
         name: "Hanadi Zakour",
         imagePath: "/images/team/HanadiZakour.jpg",
         linkedIn: "https://www.linkedin.com/in/hanadi-zakour/",
-        description: "Hanadi Zakour is an operational growth strategist with a focus on driving sustainable expansion and strategic development. She brings a unique perspective to the table, combining her expertise in business strategy with a deep commitment to social impact.",
+        description:
+          "Hanadi Zakour is an operational growth strategist with a focus on driving sustainable expansion and strategic development. She brings a unique perspective to the table, combining her expertise in business strategy with a deep commitment to social impact.",
         title: "Operational Growth Strategist, Simone Soleil Advisors",
       },
       {
         name: "Marc Segelnick",
         imagePath: "/images/team/MarcSegelnick.jpg",
         linkedIn: "https://www.linkedin.com/in/marc-segelnick-01346715/",
-        description: "Marc Segelnick is a financial services professional with experience in investment advisory, portfolio management, and financial planning. Having worked in the industry since the 1990s, including roles at Central Securities of America and UBS Financial Services, he develops investment strategies tailored to clients’ long-term goals. He holds a BS in Accounting from Brooklyn College and supports clients through personalized portfolio reviews and advisory services. Marc is also active in the investment community and serves on the executive board of Brooklyn College Hillel, alongside his charitable work.",
+        description:
+          "Marc Segelnick is a financial services professional with experience in investment advisory, portfolio management, and financial planning. Having worked in the industry since the 1990s, including roles at Central Securities of America and UBS Financial Services, he develops investment strategies tailored to clients’ long-term goals. He holds a BS in Accounting from Brooklyn College and supports clients through personalized portfolio reviews and advisory services. Marc is also active in the investment community and serves on the executive board of Brooklyn College Hillel, alongside his charitable work.",
         title: "Managing Director, Clutch Capital MGMT",
       },
     ],
@@ -506,7 +520,8 @@ export const locations: LocationEntry[] = [
     mdName: "Maryam Rana",
     mdImagePath: "/images/team/maryam-rana.jpg",
     mdLinkedIn: "https://www.linkedin.com/in/maryam-rana-0b21a728b/",
-    mdDescription: "Maryam Rana is a History and International Relations student at King’s College London, focusing on international law, South Asian history, and global politics. As President of the Foreign Policy and Security Conference, she brings together students, policymakers, and speakers to discuss geopolitical challenges. An Avicenna Foundation Scholar, she has contributed to political communications and youth-led policy advocacy through organizations including the Afghanistan and Central Asian Association and RAIA. Having participated in international discussions at Davos and UN-related events, Maryam is passionate about diplomacy, multilateralism, and amplifying young people’s voices in global affairs.",
+    mdDescription:
+      "Maryam Rana is a History and International Relations student at King’s College London, focusing on international law, South Asian history, and global politics. As President of the Foreign Policy and Security Conference, she brings together students, policymakers, and speakers to discuss geopolitical challenges. An Avicenna Foundation Scholar, she has contributed to political communications and youth-led policy advocacy through organizations including the Afghanistan and Central Asian Association and RAIA. Having participated in international discussions at Davos and UN-related events, Maryam is passionate about diplomacy, multilateralism, and amplifying young people’s voices in global affairs.",
     advisoryBoard: [
       /* hidden:
       { name: "Adam Management CIO", imagePath: "/images/team/adam-management-cio.jpg", role: "Chair" },
@@ -517,28 +532,32 @@ export const locations: LocationEntry[] = [
         name: "Frederick Toye",
         imagePath: "/images/team/frederick-toye.jfif",
         linkedIn: "https://www.linkedin.com/in/frederick-toye-48ab2648/",
-        description: "Frederick Toye is a British business leader associated with Toye, Kenning & Spencer, a historic manufacturer of ceremonial regalia, textiles, insignia, and embroidery. His work focuses on preserving traditional craftsmanship while adapting the business to contemporary markets. He also supports British manufacturing, industry partnerships, and the continued development of heritage and craft industries, helping sustain traditional skills for future generations.",
+        description:
+          "Frederick Toye is a British business leader associated with Toye, Kenning & Spencer, a historic manufacturer of ceremonial regalia, textiles, insignia, and embroidery. His work focuses on preserving traditional craftsmanship while adapting the business to contemporary markets. He also supports British manufacturing, industry partnerships, and the continued development of heritage and craft industries, helping sustain traditional skills for future generations.",
         title: "Director, Toye & Co",
       },
       {
         name: "Stuart Smith",
         imagePath: "/images/team/stuart-smith.jfif",
         linkedIn: "https://www.linkedin.com/in/stuart-smith-00380211/",
-        description: "Stuart Smith is an international education leader with extensive experience in higher education, student recruitment, and global university partnerships. Before becoming NCUK CEO in August 2021, he served as Director of International at the University of Hertfordshire, helping expand international recruitment, develop transnational education partnerships, and launch a branch campus in Egypt. At NCUK, he leads a global network connecting students with university pathways, expanding partnerships and programmes while advancing digital transformation and access to international education.",
+        description:
+          "Stuart Smith is an international education leader with extensive experience in higher education, student recruitment, and global university partnerships. Before becoming NCUK CEO in August 2021, he served as Director of International at the University of Hertfordshire, helping expand international recruitment, develop transnational education partnerships, and launch a branch campus in Egypt. At NCUK, he leads a global network connecting students with university pathways, expanding partnerships and programmes while advancing digital transformation and access to international education.",
         title: "CEO, NCUK - University Consortium",
       },
       {
         name: "Anthony Sandoval",
         imagePath: "/images/team/anthony-sandoval.jfif",
         linkedIn: "https://www.linkedin.com/in/anthony-h-sandoval/",
-        description: "Anthony Sandoval is a Principal at VesperStone Capital, working across investment advisory and capital formation. Through the firm, he helps entrepreneurs and fund managers connect with family offices and institutional investors, navigate fundraising, and pursue growth opportunities. His work focuses on building investor relationships, facilitating strategic partnerships, and supporting long-term business development.",
+        description:
+          "Anthony Sandoval is a Principal at VesperStone Capital, working across investment advisory and capital formation. Through the firm, he helps entrepreneurs and fund managers connect with family offices and institutional investors, navigate fundraising, and pursue growth opportunities. His work focuses on building investor relationships, facilitating strategic partnerships, and supporting long-term business development.",
         title: "Principal, VesperStone Capital",
       },
       {
         name: "Harriet Vocking",
         imagePath: "/images/team/HarrietVocking.jpg",
         linkedIn: "https://www.linkedin.com/in/harriet-vocking-62bab57/",
-        description: "Harriet Vocking is a strategic communications leader with over 20 years of experience in brand strategy, sustainability, and reputation management. She helped grow Eco-Age, the sustainability consultancy founded by Livia Firth, and founded Golden Goose PR, earning a Cannes Lions Gold Award. As co-founder of For.Tomorrow, she leads work in sustainability strategy, crisis communications, and greenwash prevention, helping brands communicate environmental commitments credibly and drive meaningful change through transparent storytelling.",
+        description:
+          "Harriet Vocking is a strategic communications leader with over 20 years of experience in brand strategy, sustainability, and reputation management. She helped grow Eco-Age, the sustainability consultancy founded by Livia Firth, and founded Golden Goose PR, earning a Cannes Lions Gold Award. As co-founder of For.Tomorrow, she leads work in sustainability strategy, crisis communications, and greenwash prevention, helping brands communicate environmental commitments credibly and drive meaningful change through transparent storytelling.",
         title: "Founder, For.Tomorrow",
       },
     ],
@@ -550,7 +569,8 @@ export const locations: LocationEntry[] = [
     mdName: "Satyam Pandey",
     mdImagePath: "/images/team/SatyamPandey.jpg",
     mdLinkedIn: "https://www.linkedin.com/in/satyyampandey/",
-    mdDescription: "Satyam Pandey leads TRIIBE’s India region, focusing on community building, partnerships, and outreach to connect young changemakers and nonprofit founders with opportunities to collaborate and grow. He also helps promote TRIIBE Talks, a platform connecting established and emerging social impact leaders to exchange ideas and experiences. Through his work in business development and startup growth, Satyam supports TRIIBE’s expansion in India and its mission to empower the next generation of nonprofit leaders.",
+    mdDescription:
+      "Satyam Pandey leads TRIIBE’s India region, focusing on community building, partnerships, and outreach to connect young changemakers and nonprofit founders with opportunities to collaborate and grow. He also helps promote TRIIBE Talks, a platform connecting established and emerging social impact leaders to exchange ideas and experiences. Through his work in business development and startup growth, Satyam supports TRIIBE’s expansion in India and its mission to empower the next generation of nonprofit leaders.",
     advisoryBoard: [
       /* {
         name: "Rajeev Saxena",
@@ -579,7 +599,8 @@ export const locations: LocationEntry[] = [
     mdName: "Laya Pothunuri",
     mdImagePath: "/images/team/laya-pothunuri.jpg",
     mdLinkedIn: "https://www.linkedin.com/in/laya-pothunuri-964878175/",
-    mdDescription: "Laya Pothunuri is a sustainability advocate and researcher focused on circular economy, climate justice, and inclusive design. A mechanical engineering graduate from Nanyang Technological University, she has contributed to conservation and waste-reduction initiatives and represented youth perspectives at international climate conferences. As TRIIBE’s Managing Director for Singapore and Vice Chair of its Associate Board, Laya helps connect emerging changemakers with resources and partnerships to advance sustainable social impact.",
+    mdDescription:
+      "Laya Pothunuri is a sustainability advocate and researcher focused on circular economy, climate justice, and inclusive design. A mechanical engineering graduate from Nanyang Technological University, she has contributed to conservation and waste-reduction initiatives and represented youth perspectives at international climate conferences. As TRIIBE’s Managing Director for Singapore and Vice Chair of its Associate Board, Laya helps connect emerging changemakers with resources and partnerships to advance sustainable social impact.",
     advisoryBoard: [
       /* hidden:
       { name: "Wen Chiu", imagePath: "/images/team/wen-chiu.jpg" },
@@ -588,28 +609,32 @@ export const locations: LocationEntry[] = [
         name: "Paul Brook",
         imagePath: "/images/team/paul-brook.jfif",
         linkedIn: "https://www.linkedin.com/in/paul-brook-13ab64258/",
-        description: "Paul Brook is an investment banking and corporate finance professional with approximately 30 years of experience across Wall Street and Asian capital markets, spanning principal investing, high-yield trading, and complex financial transactions. He also serves as CEO of PanEuro Group, a global merchant banking group. At Deep Green Capital, Paul focuses on investment strategy, sustainability, and long-term value creation, exploring how climate transition, ESG considerations, and global economic risks shape investment decisions.",
+        description:
+          "Paul Brook is an investment banking and corporate finance professional with approximately 30 years of experience across Wall Street and Asian capital markets, spanning principal investing, high-yield trading, and complex financial transactions. He also serves as CEO of PanEuro Group, a global merchant banking group. At Deep Green Capital, Paul focuses on investment strategy, sustainability, and long-term value creation, exploring how climate transition, ESG considerations, and global economic risks shape investment decisions.",
         title: "CEO, Deep Green Capital",
       },
       {
         name: "Christine Amour-Levar",
         imagePath: "/images/team/christine-amour-levan.jfif",
         linkedIn: "https://www.linkedin.com/in/christine-amour-levar007/",
-        description: "Christine Amour-Levar is a Singapore-based social entrepreneur and climate advocate with experience in global marketing and communications, including roles at Nike and Temasek Trust. In 2023, she co-founded Investors for Climate to connect investors with solutions in climate technology, clean energy, agriculture, and biodiversity. She also founded Her Planet Earth, supporting conservation and women-led initiatives, and Women Beyond Limits, which promotes women's leadership and mentorship. Through her ventures and her book Wild Wisdom, Christine champions climate action, sustainability, and women's empowerment.",
+        description:
+          "Christine Amour-Levar is a Singapore-based social entrepreneur and climate advocate with experience in global marketing and communications, including roles at Nike and Temasek Trust. In 2023, she co-founded Investors for Climate to connect investors with solutions in climate technology, clean energy, agriculture, and biodiversity. She also founded Her Planet Earth, supporting conservation and women-led initiatives, and Women Beyond Limits, which promotes women's leadership and mentorship. Through her ventures and her book Wild Wisdom, Christine champions climate action, sustainability, and women's empowerment.",
         title: "Co-Founder, Investors For Climate",
       },
       {
         name: "Ee Ling Lim",
         imagePath: "/images/team/EeLingLim.jpg",
         linkedIn: "https://www.linkedin.com/in/ee-ling-lim/",
-        description: "Ee Ling Lim is an entrepreneur and startup ecosystem builder with a background in investment banking and venture capital. As former Head of Market Launch at 500 Global, she led more than 65 startup accelerator programmes across international markets. She co-founded Wavesparks to empower young people across Asia through entrepreneurship education, mentorship, and startup incubation, helping aspiring founders turn ideas into impact-driven ventures. Ee Ling also serves on Singapore’s National Youth Council and National Youth Fund advisory committee and is a board director at raiSE, supporting youth development and social enterprise.",
+        description:
+          "Ee Ling Lim is an entrepreneur and startup ecosystem builder with a background in investment banking and venture capital. As former Head of Market Launch at 500 Global, she led more than 65 startup accelerator programmes across international markets. She co-founded Wavesparks to empower young people across Asia through entrepreneurship education, mentorship, and startup incubation, helping aspiring founders turn ideas into impact-driven ventures. Ee Ling also serves on Singapore’s National Youth Council and National Youth Fund advisory committee and is a board director at raiSE, supporting youth development and social enterprise.",
         title: "Co-Founder, Wavesparks",
       },
       {
         name: "Tianna Nguyen",
         imagePath: "/images/team/TiannaNguyen.jpg",
         linkedIn: "https://www.linkedin.com/in/tiannanguyen/",
-        description: "Tianna Nguyen is an investment professional, entrepreneur, and philanthropist with experience across private equity, venture capital, corporate finance, and M&A. Having worked with organisations including PwC, Credit Suisse, Invesco, and J.P. Morgan, she brings expertise in capital raising and impact investment, particularly in emerging markets. As founder of Alensia and Co-Chair of Harvard Alumni Entrepreneurs Singapore, she supports entrepreneurship, innovation, and sustainable investment. She is also a member of the Milken Young Leaders Circle and contributes to initiatives focused on women's empowerment, mentorship, and social impact.",
+        description:
+          "Tianna Nguyen is an investment professional, entrepreneur, and philanthropist with experience across private equity, venture capital, corporate finance, and M&A. Having worked with organisations including PwC, Credit Suisse, Invesco, and J.P. Morgan, she brings expertise in capital raising and impact investment, particularly in emerging markets. As founder of Alensia and Co-Chair of Harvard Alumni Entrepreneurs Singapore, she supports entrepreneurship, innovation, and sustainable investment. She is also a member of the Milken Young Leaders Circle and contributes to initiatives focused on women's empowerment, mentorship, and social impact.",
         title: "Co-Chair of HarvardAE Singapore, CEO - Alensia",
       },
     ],
@@ -621,7 +646,8 @@ export const locations: LocationEntry[] = [
     mdName: "Musa Konneh",
     mdImagePath: "/images/team/musa-konneh.jpg",
     mdLinkedIn: "https://www.linkedin.com/in/musa-konneh-079673110/",
-    mdDescription: "Musa Konneh is a community development practitioner in Sierra Leone focused on youth empowerment and opportunities for underserved communities. Through the Movement for Education and Advocacy Network Salone (MEANS-SL), he supports education, vocational skills development, and livelihood opportunities for vulnerable youth and young mothers. As TRIIBE’s Managing Director for Sierra Leone, he helps connect emerging nonprofit founders and changemakers with resources, partnerships, and opportunities to create lasting social impact.",
+    mdDescription:
+      "Musa Konneh is a community development practitioner in Sierra Leone focused on youth empowerment and opportunities for underserved communities. Through the Movement for Education and Advocacy Network Salone (MEANS-SL), he supports education, vocational skills development, and livelihood opportunities for vulnerable youth and young mothers. As TRIIBE’s Managing Director for Sierra Leone, he helps connect emerging nonprofit founders and changemakers with resources, partnerships, and opportunities to create lasting social impact.",
     advisoryBoard: [],
     advisoryBoardForming: true,
   },
@@ -631,7 +657,8 @@ export const locations: LocationEntry[] = [
     mdName: "Jonnathan Mtonga",
     mdImagePath: "/images/team/jonnathan-mtonga.jpg",
     mdLinkedIn: "https://www.linkedin.com/in/jonnathanmtonga/",
-    mdDescription: "Jonnathan Mtonga is a development and project management professional with experience in monitoring, evaluation, and international development across Zambia and Southern Africa. His work spans agriculture, trade, tourism, and mining, emphasizing program effectiveness and stakeholder collaboration. As TRIIBE’s Managing Director for Zambia, he helps connect emerging nonprofit founders and changemakers with the resources, partnerships, and opportunities needed to expand their social impact.",
+    mdDescription:
+      "Jonnathan Mtonga is a development and project management professional with experience in monitoring, evaluation, and international development across Zambia and Southern Africa. His work spans agriculture, trade, tourism, and mining, emphasizing program effectiveness and stakeholder collaboration. As TRIIBE’s Managing Director for Zambia, he helps connect emerging nonprofit founders and changemakers with the resources, partnerships, and opportunities needed to expand their social impact.",
     advisoryBoard: [],
     advisoryBoardForming: true,
   },
@@ -641,7 +668,8 @@ export const locations: LocationEntry[] = [
     mdName: "Patience Nnedinso Eze",
     mdImagePath: "/images/team/patience-nnedinso-eze.jpg",
     mdLinkedIn: "https://www.linkedin.com/in/patience-nnedinso-eze-b25b4bb7/",
-    mdDescription: "Patience Nnedinso Eze leads TRIIBE’s regional efforts in Nigeria, connecting emerging nonprofit founders and young changemakers with mentorship, funding, and collaboration opportunities. Through TRIIBE’s global network, she helps strengthen connections between Nigerian communities and the wider social impact ecosystem, supporting the next generation of nonprofit leaders in building sustainable initiatives and creating lasting change.",
+    mdDescription:
+      "Patience Nnedinso Eze leads TRIIBE’s regional efforts in Nigeria, connecting emerging nonprofit founders and young changemakers with mentorship, funding, and collaboration opportunities. Through TRIIBE’s global network, she helps strengthen connections between Nigerian communities and the wider social impact ecosystem, supporting the next generation of nonprofit leaders in building sustainable initiatives and creating lasting change.",
     advisoryBoard: [],
     advisoryBoardForming: true,
   },
@@ -662,7 +690,8 @@ export const locations: LocationEntry[] = [
     mdName: "Oshane Panton",
     mdImagePath: "/images/team/oshane-panton.jpg",
     mdLinkedIn: "https://www.linkedin.com/in/oshanepanton/",
-    mdDescription: "Oshane Panton leads TRIIBE’s work in Jamaica, connecting emerging nonprofit founders and young changemakers with mentorship, resources, and collaboration opportunities. Through his regional leadership, he supports TRIIBE’s mission to strengthen the nonprofit startup ecosystem, expand opportunities for Jamaican changemakers, and help young social impact leaders turn their ideas into meaningful action.",
+    mdDescription:
+      "Oshane Panton leads TRIIBE’s work in Jamaica, connecting emerging nonprofit founders and young changemakers with mentorship, resources, and collaboration opportunities. Through his regional leadership, he supports TRIIBE’s mission to strengthen the nonprofit startup ecosystem, expand opportunities for Jamaican changemakers, and help young social impact leaders turn their ideas into meaningful action.",
     advisoryBoard: [],
     advisoryBoardForming: true,
   },
@@ -680,42 +709,48 @@ export const ourTeam: TeamMember[] = [
     name: "Benjamin Hotaling",
     role: "Director of Fellow Success",
     imagePath: "/images/team/BenHotaling.jpeg",
-    description: "Benjamin Hotaling is an emerging nonprofit development professional based in the Washington, D.C. area, focused on helping smaller nonprofits strengthen their fundraising campaigns, partnerships, and operations. Through his involvement with the DC Tutoring & Mentoring Initiative and The Civic Leadership Initiative, he contributes to initiatives supporting community engagement, mentorship, and youth development. He is pursuing a degree in Psychology at Virginia Tech, alongside professional certifications in personal training and nutrition coaching from NASM. His interests span human behaviour, community development, and building stronger support systems for individuals and mission-driven organisations.",
+    description:
+      "Benjamin Hotaling is an emerging nonprofit development professional based in the Washington, D.C. area, focused on helping smaller nonprofits strengthen their fundraising campaigns, partnerships, and operations. Through his involvement with the DC Tutoring & Mentoring Initiative and The Civic Leadership Initiative, he contributes to initiatives supporting community engagement, mentorship, and youth development. He is pursuing a degree in Psychology at Virginia Tech, alongside professional certifications in personal training and nutrition coaching from NASM. His interests span human behaviour, community development, and building stronger support systems for individuals and mission-driven organisations.",
     linkedIn: "https://www.linkedin.com/in/benjamin-hotaling-023508256/",
   },
   {
     name: "Ben Torry",
     role: "Director of Social Media",
     imagePath: "/images/team/bentorry.png",
-    description: "Ben Torry is an entrepreneur and social commerce strategist specializing in digital growth, content distribution, and creator-led marketing. He co-founded Wrap The World, generating over 1 billion views across social media, and has built a substantial presence as a TikTok Shop affiliate, reportedly reaching 1.4 billion views. He has also advised eBay Live on social strategy. As Founder of Meadow, he is building AI-powered growth technology that helps direct-to-consumer brands identify high-performing content, automate creative distribution, and scale social commerce. His work focuses on combining content, consumer behaviour, and AI to transform how brands reach and convert audiences.",
+    description:
+      "Ben Torry is an entrepreneur and social commerce strategist specializing in digital growth, content distribution, and creator-led marketing. He co-founded Wrap The World, generating over 1 billion views across social media, and has built a substantial presence as a TikTok Shop affiliate, reportedly reaching 1.4 billion views. He has also advised eBay Live on social strategy. As Founder of Meadow, he is building AI-powered growth technology that helps direct-to-consumer brands identify high-performing content, automate creative distribution, and scale social commerce. His work focuses on combining content, consumer behaviour, and AI to transform how brands reach and convert audiences.",
     linkedIn: "https://www.linkedin.com/in/bentorry/",
   },
   {
     name: "Pranay Mishra",
     role: "Director of Technology",
     imagePath: "/images/team/pranay_latest.jpeg",
-    description: "Pranay Mishra leads Full-Stack web development at TRIIBE, managing its production website and infrastructure for nonprofit founders. A Mechanical Engineering undergraduate at BIT Mesra, he works across frameworks to keep applications fast, reliable, and maintainable. Since joining in February 2026, he has built and shipped features for the Fellowship, Grants, event ticketing, TRIIBE Index and many more components. Most recently, he launched the Summit 2027 page and built the blog page that houses The TRIIBUNE, TRIIBE's official newsletter.",
+    description:
+      "Pranay Mishra leads Full-Stack web development at TRIIBE, managing its production website and infrastructure for nonprofit founders. A Mechanical Engineering undergraduate at BIT Mesra, he works across frameworks to keep applications fast, reliable, and maintainable. Since joining in February 2026, he has built and shipped features for the Fellowship, Grants, event ticketing, TRIIBE Index and many more components. Most recently, he launched the Summit 2027 page and built the blog page that houses The TRIIBUNE, TRIIBE's official newsletter.",
     linkedIn: "https://www.linkedin.com/in/pranay--mishra/",
   },
   {
     name: "Riya Bose",
     role: "Director of Google Ad Grants",
     imagePath: "/images/team/riya-bose.jfif",
-    description: "Riya Bose leads Google Ad Grants and SEO/GEO at TRIIBE, helping expand the organization’s digital visibility and strengthen the nonprofit startup ecosystem. A Computer Science and Technology undergraduate at RVS College of Engineering and Technology, she focuses on search advertising, audience reach, and digital growth strategies that connect nonprofit founders with potential donors, volunteers, and supporters.",
+    description:
+      "Riya Bose leads Google Ad Grants and SEO/GEO at TRIIBE, helping expand the organization’s digital visibility and strengthen the nonprofit startup ecosystem. A Computer Science and Technology undergraduate at RVS College of Engineering and Technology, she focuses on search advertising, audience reach, and digital growth strategies that connect nonprofit founders with potential donors, volunteers, and supporters.",
     linkedIn: "https://www.linkedin.com/in/riya-bose-781699273/",
   },
   {
     name: "Tanuja Bodas",
     role: "Director of Studio Design",
     imagePath: "/images/team/tanuja-bodas.jpg",
-    description: "Tanuja Bodas leads Studio Design at TRIIBE, combining user experience, visual design, and digital development to strengthen the organization’s digital presence. With a Master of Science in User Experience and Interaction Design from Thomas Jefferson University, she brings expertise in product design, user research, and web experiences. At TRIIBE, she has shaped projects like the TRIIBE I00 website, creating cohesive designs that communicate the organization’s mission and empower its community.",
+    description:
+      "Tanuja Bodas leads Studio Design at TRIIBE, combining user experience, visual design, and digital development to strengthen the organization’s digital presence. With a Master of Science in User Experience and Interaction Design from Thomas Jefferson University, she brings expertise in product design, user research, and web experiences. At TRIIBE, she has shaped projects like the TRIIBE I00 website, creating cohesive designs that communicate the organization’s mission and empower its community.",
     linkedIn: "https://www.linkedin.com/in/tanujabodas23/",
   },
   {
     name: "Nancy Thadhani",
     role: "Director of Research",
     imagePath: "/images/team/nancy-thadhani.jpg",
-    description: "Nancy Thadhani leads research at TRIIBE, supporting initiatives that strengthen the nonprofit startup ecosystem. A student at Vellore Institute of Technology, she focuses on understanding the challenges early-stage nonprofits face in accessing funding, mentorship, and community. Through her research, Nancy contributes to TRIIBE’s mission of empowering young changemakers with the resources and support needed to sustain and grow their impact.",
+    description:
+      "Nancy Thadhani leads research at TRIIBE, supporting initiatives that strengthen the nonprofit startup ecosystem. A student at Vellore Institute of Technology, she focuses on understanding the challenges early-stage nonprofits face in accessing funding, mentorship, and community. Through her research, Nancy contributes to TRIIBE’s mission of empowering young changemakers with the resources and support needed to sustain and grow their impact.",
     linkedIn: "https://www.linkedin.com/in/nancy-thadhani-48501730a/",
   },
 ];
