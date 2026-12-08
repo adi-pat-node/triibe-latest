@@ -45,7 +45,7 @@ export default function ProgramOverviewTest() {
           </div>
         </section>
 
-        <section className="pt-8 md:pt-10 pb-20 px-4 md:px-12 lg:px-24 bg-white w-full">
+        <section className="pt-8 md:pt-10 pb-8 px-4 md:px-12 lg:px-24 bg-white w-full">
           <div className="max-w-[1200px] mx-auto text-center text-[#002c19] flex flex-col items-center">
             {/* Section Header */}
             {/* <div className="flex flex-col items-center justify-center gap-2 mb-8">
@@ -65,25 +65,22 @@ export default function ProgramOverviewTest() {
                 />
               </div>
 
-              <div className="flex-1 text-center md:text-left flex flex-col justify-center w-full px-4 sm:px-0">
-                <h3 className="text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] font-medium mb-4 max-w-xl mx-auto md:mx-0 leading-[1.4] tracking-tight">
-                  <span className="block">
-                    In 2025, these founders spanned 23 countries, represented
-                    653 years of nonprofit leadership,
-                  </span>{" "}
-                  and collectively raised $15.5M.
-                </h3>
+              <div className="flex-1 text-center md:text-left text-[#002c19] flex flex-col justify-center w-full px-4 sm:px-0">
+                <h2 className="text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] font-bold tracking-tight mb-4 leading-[1.4]">
+                  In 2025, these founders spanned 23 countries, represented 653
+                  years of nonprofit leadership, and collectively raised $15.5M.
+                </h2>
 
-                <div className="text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] font-medium flex flex-col gap-1 leading-[1.45] tracking-tight max-w-xl mx-auto md:mx-0">
-                  Purposefy, a company that measures social impact, <br /> found
-                  every dollar donated yields $3.60 in social return.
-                </div>
+                <h2 className="text-xl sm:text-2xl lg:text-[25px] xl:text-[27px] font-bold tracking-tight leading-[1.45]">
+                  Purposefy, a company that measures social impact, found every
+                  dollar donated yields $3.60 in social return.
+                </h2>
               </div>
             </div>
 
-            <div className="w-full max-w-[900px] mx-auto px-4 md:px-8 py-5 transition-all duration-300 hover:scale-[1.02]">
-              <div className="bg-white border border-gray-200 rounded-3xl px-8 md:px-12 py-7 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
-                <p className="text-xl md:text-xl font-medium text-[#002c19] text-center md:text-left">
+            <div className="w-full max-w-[1000px] mx-auto pb-10 transition-all duration-300 hover:scale-[1.02]">
+              <div className="bg-white border border-gray-200 rounded-3xl px-8 md:px-12 py-8 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+                <p className="text-2xl md:text-3xl font-medium text-[#002c19] text-center md:text-left">
                   The pipeline that philanthropy has been missing
                 </p>
 
@@ -121,7 +118,7 @@ export default function ProgramOverviewTest() {
           </div>
         </section>
 
-        <section className="py-12 w-full px-4 md:px-25 lg:px-50">
+        <section className="pt-2 pb-12 w-full px-4 md:px-25 lg:px-50">
           <div className="w-full max-w-[1200px] mx-auto transition-all duration-300 hover:scale-[1.02]">
             <div className="bg-white border border-gray-200 rounded-3xl px-8 md:px-12 py-8 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
               <p className="text-2xl md:text-3xl font-medium text-[#002c19]">
