@@ -194,75 +194,23 @@ export default function AboutPage() {
           <FadeUp delay={150}>
             <div
               style={{
-                display: "grid",
-                gridTemplateColumns: "1fr 1fr",
-                gridTemplateRows: "1fr 1fr",
-                gap: 6,
+                borderRadius: 10,
+                overflow: "hidden",
+                width: "100%",
                 height: 340,
               }}
             >
-              <div
+              <img
+                src="/images/summit/HeroSummit-new.png"
                 style={{
-                  borderRadius: 10,
-                  overflow: "hidden",
                   width: "100%",
                   height: "100%",
+                  objectFit: "cover",
+                  objectPosition: "center top",
+                  display: "block",
                 }}
-              >
-                <img
-                  src="/images/about/about-photo-1.jpeg"
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    objectFit: "cover",
-                    objectPosition: "center top",
-                    display: "block",
-                  }}
-                  alt="TRIIBE team"
-                />
-              </div>
-              <div
-                style={{
-                  borderRadius: 10,
-                  overflow: "hidden",
-                  width: "100%",
-                  height: "100%",
-                  gridColumn: 2,
-                  gridRow: "span 2",
-                }}
-              >
-                <img
-                  src="/images/about/TRIIBE T.png"
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    objectFit: "cover",
-                    objectPosition: "center top",
-                    display: "block",
-                  }}
-                  alt="TRIIBE team"
-                />
-              </div>
-              <div
-                style={{
-                  borderRadius: 10,
-                  overflow: "hidden",
-                  width: "100%",
-                  height: "100%",
-                }}
-              >
-                <img
-                  src="/images/about/about-photo-2.png"
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    objectFit: "cover",
-                    objectPosition: "center top",
-                    display: "block",
-                  }}
-                  alt="TRIIBE team"
-                />
-              </div>
+                alt="TRIIBE team"
+              />
             </div>
           </FadeUp>
         </div>
@@ -302,9 +250,7 @@ export default function AboutPage() {
                     opacity: count2 === 23 ? 1 : 0,
                     transition: "opacity 0.3s ease",
                   }}
-                >
-                  
-                </span>
+                ></span>
               </p>
               <p style={{ fontSize: 11, color: "#002c19cc" }}>
                 Countries covered
