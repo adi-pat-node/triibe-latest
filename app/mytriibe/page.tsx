@@ -5,6 +5,7 @@ import Footer from "@/components/footer";
 import prisma from "@/lib/prisma";
 import { getSession } from "@/lib/session";
 import { logoutAction, updateUserNameAction } from "@/app/actions/auth";
+import MediaEventsList from "@/components/mediaEventsList";
 import { UpcomingSchedule } from "@/components/dashboard/UpcomingSchedule";
 import { PartnerTools } from "@/components/dashboard/PartnerTools";
 
@@ -153,6 +154,7 @@ export default async function MyTriibePage() {
           </section>
         </div>
       </div>
+      <MediaEventsList />
 
       <Footer />
     </main>
