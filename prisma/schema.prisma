@@ -1,0 +1,47 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String?
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @default(now()) @updatedAt
+}
+
+model VerificationToken {
+  id         String   @id @default(cuid())
+  identifier String
+  token      String   @unique
+  code       String
+  expires    DateTime
+  createdAt  DateTime @default(now())
+  attempts   Int      @default(0)
+
+  @@unique([identifier, token])
+}
+
+model ScheduleItem {
+  id          String       @id @default(cuid())
+  title       String
+  description String?
+  startDate   DateTime
+  endDate     DateTime?
+  location    String?
+  link        String?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @default(now()) @updatedAt
+  type        ScheduleType @default(TRIIBE_EVENT)
+}
+
+enum ScheduleType {
+  GRANT_DEADLINE
+  TRIIBE_EVENT
+}
