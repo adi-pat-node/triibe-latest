@@ -103,7 +103,7 @@ export default async function MyTriibePage() {
             </section>
           )}
 
-          <section className="transition-all duration-300 hover:scale-[1.01]">
+          {/* <section className="transition-all duration-300 hover:scale-[1.01]">
             <div className="bg-white border border-gray-200 rounded-3xl p-8 md:p-12 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
               <div>
                 <p className="text-2xl md:text-3xl font-medium text-[#002c19]">
@@ -122,9 +122,9 @@ export default async function MyTriibePage() {
                 Explore Grants
               </Link>
             </div>
-          </section>
+          </section> */}
 
-          <section className="space-y-6">
+          {/* <section className="space-y-6">
             <div className="border-b border-gray-200 pb-4">
               <h2 className="text-2xl md:text-3xl font-bold text-[#002c19]">
                 Upcoming Dates & Grant Deadlines
@@ -136,7 +136,7 @@ export default async function MyTriibePage() {
             </div>
 
             <UpcomingSchedule events={scheduleItems} />
-          </section>
+          </section> */}
 
           <section className="space-y-6">
             <div className="border-b border-gray-200 pb-4">

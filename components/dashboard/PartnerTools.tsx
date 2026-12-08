@@ -18,14 +18,6 @@ const tools = [
     cta: "Join Fellowship",
   },
   {
-    name: "Glia",
-    category: "Open-Source & Impact",
-    description:
-      "Open-source, low-cost humanitarian medical hardware and collaborative engineering initiatives.",
-    url: "https://glia.org",
-    cta: "Explore Projects",
-  },
-  {
     name: "TechSoup",
     category: "Software Discounts",
     description:
@@ -52,7 +44,6 @@ export function PartnerTools({
 }: PartnerToolsProps) {
   return (
     <div className="space-y-8">
-      
       <div className="bg-white rounded-2xl border border-gray-200 p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:shadow-md hover:border-[#1C5945]/40 transition-all duration-300">
         <div className="max-w-2xl">
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#3036411A] rounded mb-3">
@@ -82,7 +73,6 @@ export function PartnerTools({
         </div>
       </div>
 
-      
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {tools.map((tool) => (
           <div
@@ -113,6 +103,17 @@ export function PartnerTools({
             </a>
           </div>
         ))}
+      </div>
+
+      <div className="w-full max-w-2xl mx-auto bg-[#3036410D] rounded-3xl border border-dashed border-gray-300 px-12 py-16 md:px-20 md:py-20 flex flex-col items-center justify-center text-center">
+        <div className="inline-block px-5 py-2 bg-[#3036411A] rounded-md mb-8">
+          <span className="font-semibold text-[#002c19] text-sm md:text-base uppercase tracking-wider">
+            Coming Soon
+          </span>
+        </div>
+        <h4 className="text-3xl md:text-4xl font-bold text-[#002c19]">
+          TRIIBE Grants
+        </h4>
       </div>
     </div>
   );
