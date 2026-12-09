@@ -367,7 +367,7 @@ const SummitPage = () => {
               <div className="w-60 flex flex-col items-center gap-8">
                 <div className="text-center flex flex-col items-center">
                   <span className="block text-3xl sm:text-4xl md:text-5xl font-black text-[#002c19]">
-                    200
+                    64
                   </span>
                   <span className="text-[10px] sm:text-xs md:text-sm font-semibold text-[#002c19]/80 uppercase tracking-wide">
                     Speakers
@@ -384,7 +384,7 @@ const SummitPage = () => {
               <div className="w-60 flex flex-col items-center gap-8">
                 <div className="text-center flex flex-col items-center">
                   <span className="block text-3xl sm:text-4xl md:text-5xl font-black text-[#002c19]">
-                    100
+                    32
                   </span>
                   <span className="text-[10px] sm:text-xs md:text-sm font-semibold text-[#002c19]/80 uppercase tracking-wide">
                     Philentrepreneurs
