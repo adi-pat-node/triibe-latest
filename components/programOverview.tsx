@@ -14,21 +14,21 @@ const pillars = [
     title: "Direct funding",
     image: "/images/home/4-girls-holding-painting-triibe.png",
     description:
-      "We pool capital from our donor community and distribute unrestricted grants every quarter. Young founders can focus on scaling their impact instead of chasing endless fundraising rounds.",
+      "Our intention is to back founders, not just projects. With gratitude to our donor community, we pool gifts into unrestricted grants for the TRIIBE I00, so they can spend more time on their work and less time fundraising.",
   },
   {
     id: "operational-support",
     title: "Operational support",
     image: "/images/photogallery/photo-3.jpg",
     description:
-      "Beyond funding, fellows get practical backing to run organizations; from AI upskilling to hands-on operating guidance and mental health support.",
+      "Alongside funding, fellows receive practical support to run their organizations: AI upskilling, an AI-powered grant database, hands-on operating guidance, weekly mental performance coaching, and monthly Founder to Founder sessions with peers.",
   },
   {
     id: "peer-visibility",
     title: "Peer visibility",
-    image: "/images/photogallery/photo-1.jpg",
+    image: "/images/events/summit-5.jpeg",
     description:
-      "We put emerging founders in rooms with seasoned leaders, media, and funders through TRIIBE Talks and our annual Next-Gen Summit. Being seen by the right peers early-on is a significant advantage.",
+      "Through TRIIBE Talks, our annual Next-Gen Summit and our media partners, we're grateful to bring emerging founders into rooms with seasoned leaders and funders, and to share their stories more widely.",
   },
 ] as const;
 
