@@ -18,19 +18,19 @@ const SummitPage = () => {
       highlight: {
         image: "/images/summit/cohort-friday.jpeg",
         label: "FRIDAY · First Day",
-        name: "Cohort Day & Dinner Concert",
+        name: "TRIIBE Talks & Friday Concert",
         description:
-          "Round tables, workshops, an intimate evening dinner and private concert.",
+          "Fireside chats pairing TRIIBE I00 founders with TRIIBE Guests, then an evening reception and concert.",
         bullets: [
-          "Observatory views",
-          "Cohort workshops & fireside chats",
-          "Private dinner concert",
+          "Fireside chats",
+          "Activations and break space",
+          "Friday concert",
         ],
       },
       items: [
         {
           time: "8:30 AM",
-          title: "Morning fellow activation",
+          title: "Morning fellow workshop",
         },
         {
           time: "10:30 AM",
@@ -42,62 +42,76 @@ const SummitPage = () => {
         },
         {
           time: "11:15 AM",
-          title: "Block 1 - 3 TRIIBE Talks and morning activation zone",
+          title: "TRIIBE Talks",
         },
-        { time: "11:45 AM", title: "10 minute break" },
+        {
+          time: "11:45 AM",
+          title: "10 minute break",
+        },
         {
           time: "11:55 AM",
-          title: "Block 2 - 3 TRIIBE Talks and morning activation zone",
+          title: "TRIIBE Talks",
         },
-        { time: "12:25 PM", title: "10 minute break" },
+        {
+          time: "12:25 PM",
+          title: "10 minute break",
+        },
         {
           time: "12:35 PM",
-          title: "Block 3 - 3 TRIIBE Talks and morning activation zone",
+          title: "TRIIBE Talks",
         },
         {
           time: "1:05 PM",
-          title: "Block 4 - 3 TRIIBE Talks and morning activation zone",
-        },
-        {
-          time: "1:35 PM",
           title: "Lunch and activations",
         },
-        { time: "2:25 PM", title: "10 minute break" },
+        {
+          time: "1:55 PM",
+          title: "TRIIBE Talks",
+        },
+        {
+          time: "2:25 PM",
+          title: "10 minute break",
+        },
         {
           time: "2:35 PM",
           title: "TRIIBE Talks",
         },
-        { time: "3:05 PM", title: "10 minute break" },
         {
-          time: "3:15 PM",
-          title: "TRIIBE Talks",
+          time: "3:05 PM",
+          title: "30 minute break",
         },
-        { time: "3:45 PM", title: "10 minute break" },
         {
-          time: "3:55 PM",
-          title: "TRIIBE Talks",
-        },
-        { time: "4:25 PM", title: "10 minute break" },
-        {
-          time: "4:35 PM",
+          time: "3:35 PM",
           title: "TRIIBE Talks",
         },
         {
-          time: "5:05 PM",
+          time: "4:05 PM",
+          title: "10 minute break",
+        },
+        {
+          time: "4:15 PM",
+          title: "TRIIBE Talks",
+        },
+        {
+          time: "4:45 PM",
+          title: "10 minute break",
+        },
+        {
+          time: "4:55 PM",
+          title: "TRIIBE Talks",
+        },
+        {
+          time: "5:25 PM",
           title: "Closing remarks",
         },
         {
-          time: "5:20 PM",
-          title: "Reception & friday Concert",
+          time: "5:30 PM",
+          title: "Reception & Friday concert",
         },
         {
           time: "7:30 PM",
           title: "TRIIBE I00 dinner",
         },
-        /* {
-          time: "9:00 PM",
-          title: "Night ends",
-        }, */
       ],
     },
     {
@@ -109,17 +123,17 @@ const SummitPage = () => {
         label: "SATURDAY · Second Day",
         name: "TRIIBE Talks",
         description:
-          "300 attendees across seven simultaneous stages hosting TRIIBE Talks.",
+          "Fireside chats pairing TRIIBE I00 founders with TRIIBE Guests.",
         bullets: [
-          "3 parallel speaking rooms",
-          "Community activations",
+          "2 talk rooms",
+          "Activations and break space",
           "New York panoramic views",
         ],
       },
       items: [
         {
           time: "8:30 AM",
-          title: "Morning fellow activation",
+          title: "Morning fellow workshop",
         },
         {
           time: "10:30 AM",
@@ -131,53 +145,66 @@ const SummitPage = () => {
         },
         {
           time: "11:15 AM",
-          title: "Block 1 - 3 TRIIBE Talks and morning activation zone",
+          title: "TRIIBE Talks",
         },
-        { time: "11:45 AM", title: "10 minute break" },
+        {
+          time: "11:45 AM",
+          title: "10 minute break",
+        },
         {
           time: "11:55 AM",
-          title: "Block 2 - 3 TRIIBE Talks and morning activation zone",
+          title: "TRIIBE Talks",
         },
-        { time: "12:25 PM", title: "10 minute break" },
+        {
+          time: "12:25 PM",
+          title: "10 minute break",
+        },
         {
           time: "12:35 PM",
-          title: "Block 3 - 3 TRIIBE Talks and morning activation zone",
+          title: "TRIIBE Talks",
         },
         {
           time: "1:05 PM",
-          title: "Block 4 - 3 TRIIBE Talks and morning activation zone",
-        },
-        {
-          time: "1:35 PM",
           title: "Lunch and activations",
         },
-        { time: "2:25 PM", title: "10 minute break" },
+        {
+          time: "1:55 PM",
+          title: "TRIIBE Talks",
+        },
+        {
+          time: "2:25 PM",
+          title: "10 minute break",
+        },
         {
           time: "2:35 PM",
           title: "TRIIBE Talks",
         },
-        { time: "3:05 PM", title: "10 minute break" },
         {
-          time: "3:15 PM",
-          title: "TRIIBE Talks",
+          time: "3:05 PM",
+          title: "30 minute break",
         },
-        { time: "3:45 PM", title: "10 minute break" },
         {
-          time: "3:55 PM",
-          title: "TRIIBE Talks",
-        },
-        { time: "4:25 PM", title: "10 minute break" },
-        {
-          time: "4:35 PM",
-          title: "TRIIBE Talks",
-        },
-        { time: "5:05 PM", title: "10 minute break" },
-        {
-          time: "5:15 PM",
+          time: "3:35 PM",
           title: "TRIIBE Talks",
         },
         {
-          time: "5:45 PM",
+          time: "4:05 PM",
+          title: "10 minute break",
+        },
+        {
+          time: "4:15 PM",
+          title: "TRIIBE Talks",
+        },
+        {
+          time: "4:45 PM",
+          title: "10 minute break",
+        },
+        {
+          time: "4:55 PM",
+          title: "TRIIBE Talks",
+        },
+        {
+          time: "5:25 PM",
           title: "Closing remarks",
         },
       ],
@@ -189,32 +216,28 @@ const SummitPage = () => {
       highlight: {
         image: "/images/summit/javitscenter.jpg",
         label: "SATURDAY",
-        name: "Black Tie VIP Gala & Fashion Show",
+        name: "Concert, Fashion Show & Closing Party",
         description:
-          "300 curated guests. Featuring keynotes, concerts and a fashion show.",
+          "Featuring a concert, a next-gen fashion show and a closing party with dinner.",
         bullets: [
-          "Creative Cocktail attire",
-          "Next-Gen designed runway show",
-          "Keynotes and concerts",
+          "Creative cocktail attire",
+          "Next-gen designer fashion show",
+          "Concert and closing party",
         ],
       },
       items: [
         {
+          time: "5:40 PM",
+          title: "Saturday concert",
+        },
+        {
           time: "6:00 PM",
-          title: "Saturday Concert",
+          title: "Fashion show",
         },
         {
-          time: "6:20 PM",
-          title: "Fashion Show",
+          time: "6:30 PM",
+          title: "Closing party with served dinner",
         },
-        {
-          time: "7:00 PM",
-          title: "Closing Party with served dinner",
-        },
-        /* {
-          time: "10:00 PM",
-          title: "End of the night",
-        }, */
       ],
     },
   ];
@@ -253,7 +276,6 @@ const SummitPage = () => {
     <main className="min-h-screen bg-white">
       <Header />
 
-      
       <div className="w-full bg-[#F5F5F5] py-4 px-4 text-center border-b border-gray-200">
         <Link
           href="/summit-2026"
@@ -266,7 +288,6 @@ const SummitPage = () => {
         </Link>
       </div>
 
-      
       <section className="relative w-full bg-white overflow-hidden pb-20">
         <div className="relative w-full min-h-[500px] md:min-h-[580px] lg:min-h-[640px] flex items-center justify-center overflow-hidden">
           <Image
@@ -314,7 +335,6 @@ const SummitPage = () => {
           </div>
         </div>
 
-        
         <div className="max-w-6xl mx-auto px-4 md:px-12 lg:px-20 pt-16">
           <p className="text-md sm:text-lg text-[#002c19] font-medium text-center max-w-3xl mx-auto leading-relaxed mb-12">
             The annual gathering of the TRIIBE I00
@@ -325,11 +345,8 @@ const SummitPage = () => {
             </span>
           </p>
 
-          
           <div className="w-full border-t border-gray-100 pt-8">
             <div className="flex flex-wrap items-start justify-center gap-8 sm:gap-12">
-              
-              
               <div className="w-60 flex flex-col items-center gap-8">
                 <div className="text-center flex flex-col items-center">
                   <span className="block text-3xl sm:text-4xl md:text-5xl font-black text-[#002c19]">
@@ -347,11 +364,10 @@ const SummitPage = () => {
                 </a>
               </div>
 
-              
               <div className="w-60 flex flex-col items-center gap-8">
                 <div className="text-center flex flex-col items-center">
                   <span className="block text-3xl sm:text-4xl md:text-5xl font-black text-[#002c19]">
-                    200
+                    64
                   </span>
                   <span className="text-[10px] sm:text-xs md:text-sm font-semibold text-[#002c19]/80 uppercase tracking-wide">
                     Speakers
@@ -365,11 +381,10 @@ const SummitPage = () => {
                 </a>
               </div>
 
-              
               <div className="w-60 flex flex-col items-center gap-8">
                 <div className="text-center flex flex-col items-center">
                   <span className="block text-3xl sm:text-4xl md:text-5xl font-black text-[#002c19]">
-                    100
+                    32
                   </span>
                   <span className="text-[10px] sm:text-xs md:text-sm font-semibold text-[#002c19]/80 uppercase tracking-wide">
                     Philentrepreneurs
@@ -382,13 +397,11 @@ const SummitPage = () => {
                   Last year highlights
                 </Link>
               </div>
-
             </div>
           </div>
         </div>
       </section>
 
-      
       <section
         className="pt-16 pb-20 px-4 md:px-25 lg:px-50 bg-white"
         id="schedule"
@@ -488,7 +501,7 @@ const SummitPage = () => {
                         </span>
 
                         {item.title === "BREAK" ||
-                        item.title === "10 minute break" ? (
+                        item.title.toLowerCase().includes("break") ? (
                           <div className="flex items-center gap-4 w-full">
                             <div className="flex-1 h-px bg-gray-300"></div>
                             <span className="text-xs text-[#002c19]/80 tracking-[0.3em] uppercase">
@@ -501,12 +514,6 @@ const SummitPage = () => {
                             <p className="text-sm font-semibold text-[#002c19] mb-1">
                               {item.title}
                             </p>
-
-                            {item.description && (
-                              <p className="text-xs text-[#002c19]/80 leading-relaxed">
-                                {item.description}
-                              </p>
-                            )}
                           </div>
                         )}
                       </div>
@@ -519,7 +526,6 @@ const SummitPage = () => {
         </div>
       </section>
 
-      
       <section
         className="pt-16 pb-20 px-4 md:px-25 lg:px-50 bg-[#F5F5F5]"
         id="tickets"
@@ -534,7 +540,6 @@ const SummitPage = () => {
         </div>
       </section>
 
-      
       {/* <section className="pt-20 pb-24 px-4 md:px-12 lg:px-24 bg-[#05291b] text-white">
         <div className="max-w-5xl mx-auto flex flex-col items-center">
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-center mb-3">
@@ -576,7 +581,6 @@ const SummitPage = () => {
         </div>
       </section> */}
 
-      
       <section className="py-16 w-full px-4 md:px-25 lg:px-50 bg-[#F5F5F5]">
         <div className="w-full max-w-[1200px] mx-auto transition-all duration-300 hover:scale-[1.02]">
           <div className="bg-white border border-gray-200 rounded-3xl px-8 md:px-12 py-8 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
@@ -594,7 +598,6 @@ const SummitPage = () => {
         </div>
       </section>
 
-      
       <Script
         src="https://widgets.givebutter.com/latest.umd.cjs?acct=xLAdgtMt2xZoh67c&p=other"
         strategy="lazyOnload"
