@@ -91,7 +91,7 @@ export const associateBoard: Person[] = [
   {
     name: "Rida Karim",
     role: "Member",
-    imagePath: "/images/team/rida-karim.jpg",
+    imagePath: "/images/triibe100/rida-karim-new.jpeg",
     description:
       "Rida Karim is a technology advocate and youth leader dedicated to expanding access to STEM education. As Founder and CEO of Technology Youth Empowerment, she empowers young people through hands-on STEM learning and supports underrepresented communities. She has co-authored a Brookings Institution report on generative AI and student well-being and serves as Co-Chair of Youth at UNA-USA, having previously led its Technology Committee. Through OpenAI’s Product Lab and recognition from NCWIT and the Women of the Future Programme, Rida brings together research, AI advocacy, and youth leadership to promote equitable access to technology.",
     linkedIn: "https://www.linkedin.com/in/ridakarim/",

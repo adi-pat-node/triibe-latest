@@ -845,7 +845,7 @@ const restOverrides: Partial<Founder>[] = [
     bio: "Founder and CEO, Technology Youth Empowerment",
     description:
       " Founded Technology Youth Empowerment while in high school after seeing how STEM education could prioritize getting the right answer over genuine curiosity and understanding. The student-led nonprofit brings hands-on, curiosity-first STEM education to K–8 students through trained high school mentors, serving Title I schools and underserved communities through workshops, school programs, community partnerships, and take-home STEM kits. TYE has now expanded to 48 schools and community centers across the Washington, DC region, with a new Girls in STEM program serving 150 middle-school girls in Fairfax County.\n\nIts founder previously served as Student Representative to the Fairfax County School Board, advocating for equitable access to technology and computer science for a district of 183,000 students. Now a first-year student at the University of Virginia studying Data Science and Public Policy & Leadership, Rida has presented her work at the United Nations, MIT, Brookings Institution, and World Economic Forum. She was named a 2025 NCWIT Aspirations in Computing Award winner and selected as a 2025–26 UNA-USA Global Goals Ambassador, while TYE was also recognized as a 2025 Carnegie Young Leaders project.",
-    image: "/images/triibe100/RidaKarim.png",
+    image: "/images/triibe100/rida-karim-new.jpeg",
     website: "https://tyeconnects.org/",
     linkedin: "https://www.linkedin.com/in/ridakarim/",
   },
