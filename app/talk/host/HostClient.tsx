@@ -230,6 +230,12 @@ const HostEventPage = () => {
         body: JSON.stringify(formData),
       });
 
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "host_talk_submit",
+        form_name: "host_a_talk",
+      });
+
       setSubmitSuccess(true);
       router.push("/talk/speakerbrief?submission=success");
     } catch (err) {
