@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 import { Check, CheckCircle2, ExternalLink, Loader2 } from "lucide-react";
@@ -79,33 +80,27 @@ export default function JoinPage() {
     <main className="min-h-screen bg-[#F5F5F5] flex flex-col">
       <Header />
 
-      <section className="flex-1 py-14 md:py-20 px-4 sm:px-6 md:px-10">
+      <section className="flex-1 pt-24 md:pt-32 pb-16 md:pb-24 px-4 sm:px-6 md:px-10">
         <div className="max-w-4xl mx-auto">
-          {/* Intro / Mission Card */}
-          <div className="bg-[#002c19] text-white rounded-3xl p-8 sm:p-12 mb-8 shadow-sm">
-            <h1 className="text-3xl sm:text-4xl md:text-[42px] font-bold tracking-tight mb-5">
-              Join the TRIIBE team.
+          {/* Page Title & Subtitle */}
+          <div className="text-left mb-10">
+            <h1 className="text-4xl md:text-5xl font-bold text-[#002c19] tracking-tighter leading-none mb-3.5 flex flex-wrap items-baseline gap-x-3 gap-y-2">
+              <span>Join the</span>
+              <span className="relative inline-block h-[0.76em] w-[2.6em] translate-y-[0.02em]">
+                <Image
+                  src="/images/TRIIBELOGOS/TRIIBE NAME.png"
+                  alt="TRIIBE"
+                  fill
+                  className="object-contain object-left"
+                  priority
+                />
+              </span>
+              <span>Team</span>
             </h1>
-
-            <div className="space-y-3.5 text-sm sm:text-base text-white/90 leading-relaxed max-w-3xl">
-              <p>
-                We&apos;re growing the team behind the TRIIBE I00, and we&apos;d
-                love to invite you to apply!
-              </p>
-              <p>
-                Our salary range will be between $800 and $2000 per month.
-              </p>
-              <p>
-                Our mission is to embed philanthropic values in future
-                generations. To do so, each year we curate an index of 100
-                leading nonprofit founders under 30, called the TRIIBE I00,
-                providing direct funding, operational support, and visibility.
-              </p>
-              <p className="text-white/80">
-                In 2025, these founders spanned 23 countries, represented 653
-                years of nonprofit leadership, and collectively raised $15.5M.
-              </p>
-            </div>
+            <p className="text-sm sm:text-base text-[#002c19]/80 leading-relaxed">
+              We&apos;re growing the team behind the TRIIBE I00, salary range
+              between $800 and $2000 per month.
+            </p>
           </div>
 
           {submitted ? (
@@ -224,8 +219,9 @@ export default function JoinPage() {
                   htmlFor="whyTriibe"
                   className="block text-base font-bold text-[#002c19] mb-2"
                 >
-                  In 2 sentences, what draws you to backing nonprofit founders
-                  under 30? <span className="text-red-600">*</span>
+                  In 2 sentences, what are you personally passionate about, and
+                  how can TRIIBE support you along your journey?{" "}
+                  <span className="text-red-600">*</span>
                 </label>
                 <textarea
                   id="whyTriibe"
@@ -240,16 +236,14 @@ export default function JoinPage() {
 
               {/* Question 2 + Social Links */}
               <div>
-                <div className="p-4 sm:p-5 rounded-2xl bg-[#F5F5F5] border border-gray-200/80 mb-3.5 text-sm text-[#002c19]/85 space-y-2">
-                  <p className="font-semibold text-[#002c19]">
-                    Take a look at and follow our socials:
-                  </p>
-                  <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+                <div className="p-4 sm:p-5 rounded-2xl bg-[#F5F5F5] border border-gray-200/80 mb-3.5 text-sm text-[#002c19]/85 text-center space-y-2">
+                  <p>Take a look at and follow our socials:</p>
+                  <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-6">
                     <a
                       href="https://instagram.com/triibe.talk"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-[#1C5945] font-medium underline underline-offset-4 hover:text-[#002c19]"
+                      className="inline-flex items-center gap-1.5 text-sm text-[#002c19]/85 underline underline-offset-4 hover:text-[#002c19] transition-colors"
                     >
                       <span>instagram.com/triibe.talk</span>
                       <ExternalLink size={13} />
@@ -258,13 +252,13 @@ export default function JoinPage() {
                       href="https://www.linkedin.com/company/triibe"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-[#1C5945] font-medium underline underline-offset-4 hover:text-[#002c19]"
+                      className="inline-flex items-center gap-1.5 text-sm text-[#002c19]/85 underline underline-offset-4 hover:text-[#002c19] transition-colors"
                     >
                       <span>linkedin.com/company/triibe</span>
                       <ExternalLink size={13} />
                     </a>
                   </div>
-                  <p className="text-xs text-[#002c19]/75 pt-1">
+                  <p>
                     We know they need improvement, that&apos;s why we&apos;re
                     hiring and need your help.
                   </p>
