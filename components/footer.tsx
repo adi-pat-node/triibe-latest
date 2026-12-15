@@ -16,6 +16,7 @@ const footerColumns = [
   {
     title: "Partner",
     links: [
+      { label: "Join", href: "/join" },
       {
         label: "Donate",
         href: "https://donate.rayzeapp.com/orgs/tIbe07j0XKkLQezHHXoz",
