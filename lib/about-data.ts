@@ -179,6 +179,16 @@ export const legacyBoard: Person[] = [
       "Stefan Avivson is a serial entrepreneur, CEO advisor and author. Having been through 15 startups, five exits and two bankruptcies, he brings firsthand experience of building, scaling, selling and losing businesses. His expertise in commercial strategy, founder psychology, traction and growth brings a practical entrepreneurial perspective to the fund's investment decisions and portfolio founders. He also serves as Chair of the TRIIBE Legacy Board.",
     linkedIn: "https://www.linkedin.com/in/avivson/",
   },
+  {
+    name: "Christina Habib",
+    role: "Vice Chair",
+    title:
+      "Legacy board vice chair, former Unilever, P&G, MSD, Booz Allen",
+    imagePath: "/images/summit/ChristinaHabib.png",
+    description:
+      "Christina Habib is a senior business and insights leader with extensive experience in consumer strategy, innovation, and corporate governance. As Chief Insights Officer for Unilever’s Beauty & Wellbeing business, she leads consumer insights that inform brand strategy, innovation, and business growth. She also serves as a Non-Executive Director and Supervisory Board Member at MSD, contributing to governance, risk oversight, financial diligence, portfolio transformation, and executive succession decisions. Her work spans strategic leadership, organisational transformation, and stakeholder engagement across global businesses.",
+    linkedIn: "https://www.linkedin.com/in/christina-habib/",
+  },
   /* {
     name: "Chelsea Toler",
     //role: "Vice Chair",
@@ -394,15 +404,6 @@ export const legacyBoard: Person[] = [
     description:
       "Iva Kaufman is a philanthropy and social impact strategist specializing in nonprofit management, foundation advising, and sustainable development. Through Iva Kaufman Associates, she advises businesses, foundations, and nonprofits on initiatives promoting gender equality, environmental sustainability, and community development. Her work connects financial resources with meaningful social outcomes, supporting women’s advancement, conservation, and cultural initiatives. She also contributes to international development and peacebuilding efforts, including engagement with the United Nations High-Level Political Forum.",
     linkedIn: "https://www.linkedin.com/in/iva-kaufman-b08242a/",
-  },
-  {
-    name: "Christina Habib",
-    title:
-      "Former Chief Insight Officer, Unilever; previously P&G, MSD and Booz Allen",
-    imagePath: "/images/summit/ChristinaHabib.png",
-    description:
-      "Christina Habib is a senior business and insights leader with extensive experience in consumer strategy, innovation, and corporate governance. As Chief Insights Officer for Unilever’s Beauty & Wellbeing business, she leads consumer insights that inform brand strategy, innovation, and business growth. She also serves as a Non-Executive Director and Supervisory Board Member at MSD, contributing to governance, risk oversight, financial diligence, portfolio transformation, and executive succession decisions. Her work spans strategic leadership, organisational transformation, and stakeholder engagement across global businesses.",
-    linkedIn: "https://www.linkedin.com/in/christina-habib/",
   },
   {
     name: "Isla Moon",
