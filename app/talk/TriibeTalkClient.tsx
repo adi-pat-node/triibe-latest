@@ -122,16 +122,16 @@ const mediaCards = [
   {
     id: "newsletter",
     title: "TRIIBUNE Newsletter",
-    image: "/images/triibetalk/cohort.avif",
-    badge: "November 2026",
-    heading: "Monthly Update | November 2026",
+    image: "/images/about/about-photo-2.png",
+    badge: "December 2026",
+    heading: "Monthly Update | December 2026",
     description:
-      "Check out the latest updates, stories, and community news in our November 2026 edition.",
+      "Check out the latest updates, stories, and community news in our December 2026 edition.",
     buttons: [
       {
         type: "link",
         text: "Read",
-        href: "/blog/the-triibune-nov26",
+        href: "/blog/the-triibune-0e08b05db5ce81d2",
       },
     ],
   },
