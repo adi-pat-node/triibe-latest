@@ -383,23 +383,26 @@ export default function AboutPage() {
 
           <FadeUp delay={100}>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
-              <div className="col-span-2 md:col-span-3 lg:col-span-4 flex justify-center mb-2 lg:mb-4">
-                <div
-                  className="w-full max-w-[160px] sm:max-w-[200px] md:max-w-xs lg:w-1/4 cursor-pointer transition-transform duration-200 hover:-translate-y-1"
-                  onClick={() => setSelectedMember(legacyBoard[0])}
-                  role="button"
-                  tabIndex={0}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter" || e.key === " ") {
-                      setSelectedMember(legacyBoard[0]);
-                    }
-                  }}
-                >
-                  <LegacyMemberItem person={legacyBoard[0]} />
-                </div>
+              <div className="col-span-2 md:col-span-3 lg:col-span-4 flex justify-center gap-6 mb-2 lg:mb-4">
+                {legacyBoard.slice(0, 2).map((person) => (
+                  <div
+                    key={person.name}
+                    className="w-full max-w-[160px] sm:max-w-[200px] md:max-w-xs lg:w-[calc(25%-18px)] cursor-pointer transition-transform duration-200 hover:-translate-y-1"
+                    onClick={() => setSelectedMember(person)}
+                    role="button"
+                    tabIndex={0}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        setSelectedMember(person);
+                      }
+                    }}
+                  >
+                    <LegacyMemberItem person={person} />
+                  </div>
+                ))}
               </div>
 
-              {legacyBoard.slice(1).map((person) => (
+              {legacyBoard.slice(2).map((person) => (
                 <div
                   key={person.name}
                   className="w-full cursor-pointer transition-transform duration-200 hover:-translate-y-1"
