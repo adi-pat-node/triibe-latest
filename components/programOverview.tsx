@@ -1,12 +1,51 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { X } from "lucide-react";
 import Header from "./header";
 import Footer from "./footer";
 import WorldMapSection from "@/components/triibe100/WorldMapSection";
 
+const pillars = [
+  {
+    id: "direct-funding",
+    title: "Direct funding",
+    image: "/images/home/4-girls-holding-painting-triibe.png",
+    description:
+      "Our intention is to back founders, not just projects. With gratitude to our donor community, we pool gifts into unrestricted grants for the TRIIBE I00, so they can spend more time on their work and less time fundraising.",
+  },
+  {
+    id: "operational-support",
+    title: "Operational support",
+    image: "/images/photogallery/photo-3.jpg",
+    description:
+      "Alongside funding, fellows receive practical support to run their organizations: AI upskilling, an AI-powered grant database, hands-on operating guidance, weekly mental performance coaching, and monthly Founder to Founder sessions with peers.",
+  },
+  {
+    id: "peer-visibility",
+    title: "Peer visibility",
+    image: "/images/events/summit-5.jpeg",
+    description:
+      "Through TRIIBE Talks, our annual Next-Gen Summit and our media partners, we're grateful to bring emerging founders into rooms with seasoned leaders and funders, and to share their stories more widely.",
+  },
+] as const;
+
+type Pillar = (typeof pillars)[number];
+
 export default function ProgramOverviewTest() {
+  const [activePillar, setActivePillar] = useState<Pillar | null>(null);
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setActivePillar(null);
+    };
+    if (activePillar) {
+      window.addEventListener("keydown", handleKeyDown);
+    }
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [activePillar]);
   return (
     <>
       <main className="w-full flex flex-col">
@@ -24,23 +63,18 @@ export default function ProgramOverviewTest() {
             </div>
 
             <div className="w-full max-w-[260px] shrink-0 flex flex-col gap-3 lg:gap-3.5">
-              <div className="border border-[#002c19] px-6 py-5 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-                <h4 className="text-lg font-bold text-center text-white whitespace-nowrap">
-                  Direct funding
-                </h4>
-              </div>
-
-              <div className="border border-[#002c19] px-6 py-5 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-                <h4 className="text-lg font-bold text-center text-white whitespace-nowrap">
-                  Operational support
-                </h4>
-              </div>
-
-              <div className="border border-[#002c19] px-6 py-5 flex items-center justify-center rounded-2xl bg-[#002c19] shadow-sm transition-all duration-300 hover:shadow-md">
-                <h4 className="text-lg font-bold text-center text-white whitespace-nowrap">
-                  Peer visibility
-                </h4>
-              </div>
+              {pillars.map((pillar) => (
+                <button
+                  key={pillar.id}
+                  type="button"
+                  onClick={() => setActivePillar(pillar)}
+                  className="w-full border border-[#002c19] px-6 py-5 flex items-center justify-center rounded-2xl bg-[#002c19] hover:bg-[#1C5945] hover:border-[#1C5945] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
+                >
+                  <span className="text-lg font-bold text-center text-white whitespace-nowrap">
+                    {pillar.title}
+                  </span>
+                </button>
+              ))}
             </div>
           </div>
         </section>
@@ -197,6 +231,56 @@ export default function ProgramOverviewTest() {
           </div>
         </section> */}
       </main>
+
+      {activePillar && (
+        <div
+          onClick={() => setActivePillar(null)}
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/45 backdrop-blur-[2px] animate-in fade-in duration-200"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="pillar-modal-title"
+            className="relative w-full max-w-[960px] bg-white border border-gray-100 rounded-[32px] shadow-2xl p-8 sm:p-12 overflow-hidden"
+          >
+            <button
+              type="button"
+              onClick={() => setActivePillar(null)}
+              aria-label="Close modal"
+              className="absolute top-6 right-6 w-11 h-11 rounded-full flex items-center justify-center text-[#002c19]/70 hover:text-[#002c19] hover:bg-gray-100 transition-colors cursor-pointer"
+            >
+              <X size={24} />
+            </button>
+
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-10">
+              <div className="relative w-full md:w-[360px] h-[250px] sm:h-[310px] shrink-0 rounded-2xl overflow-hidden bg-[#002c19]/5">
+                <Image
+                  src={activePillar.image}
+                  alt={activePillar.title}
+                  fill
+                  className="object-cover"
+                />
+              </div>
+
+              <div className="flex-1 text-center md:text-left pr-0 md:pr-6">
+                {/* <div className="inline-block px-4 py-1.5 rounded-full bg-[#002c19]/10 text-[#002c19] text-sm font-semibold tracking-wide mb-4">
+                  Our Approach
+                </div> */}
+                <h3
+                  id="pillar-modal-title"
+                  className="text-3xl sm:text-4xl font-bold text-[#002c19] mb-4 tracking-tight"
+                >
+                  {activePillar.title}
+                </h3>
+                <p className="text-base sm:text-lg text-[#002c19]/85 leading-relaxed font-normal">
+                  {activePillar.description}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </>
   );
 }
