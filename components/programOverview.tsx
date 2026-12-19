@@ -155,13 +155,13 @@ export default function ProgramOverviewTest() {
         <section className="pt-2 pb-12 w-full px-4 md:px-25 lg:px-50">
           <div className="w-full max-w-[1200px] mx-auto transition-all duration-300 hover:scale-[1.02]">
             <div className="bg-white border border-gray-200 rounded-3xl px-8 md:px-12 py-8 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
-              <p className="text-2xl md:text-3xl font-medium text-[#002c19]">
+              <p className="text-2xl md:text-3xl font-medium text-[#002c19] text-center md:text-left">
                 Hear from our philentrepreneurs
               </p>
 
               <Link
                 href="/talk"
-                className="inline-flex items-center justify-center h-[44px] px-10 rounded-sm font-semibold text-base bg-[#002c19] text-white hover:bg-[#1C5945] whitespace-nowrap transition-all duration-300   hover:text-white hover:scale-105"
+                className="inline-flex items-center justify-center h-[44px] px-10 rounded-sm font-semibold text-base bg-[#002c19] text-white hover:bg-[#1C5945] whitespace-nowrap transition-all duration-300 hover:text-white hover:scale-105"
               >
                 TRIIBE Talk
               </Link>
