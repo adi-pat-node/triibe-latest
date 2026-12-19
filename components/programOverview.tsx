@@ -19,7 +19,7 @@ const pillars = [
   {
     id: "operational-support",
     title: "Operational support",
-    image: "/images/photogallery/photo-3.jpg",
+    image: "/images/photogallery/operational-support.jpeg",
     description:
       "Alongside funding, fellows receive practical support to run their organizations: AI upskilling, an AI-powered grant database, hands-on operating guidance, weekly mental performance coaching, and monthly Founder to Founder sessions with peers.",
   },
